@@ -1,0 +1,4844 @@
+{
+  "as_of": "2026-12-14",
+  "source": "DefiLlama https://api.llama.fi/protocols, fetched 2026-12-14T00:00:00.000Z (SYNTHETIC FIXTURE - not real data)",
+  "floor_usd": 50000000,
+  "protocols": [
+    {
+      "slug": "aeroaero-82",
+      "name": "AeroAero 82",
+      "category": "Dexs",
+      "chains": [
+        "Polygon",
+        "Avalanche"
+      ],
+      "tvl_usd": 151226808,
+      "change_7d": -9.4967,
+      "mcap_usd": 117978301,
+      "listed_at": "2025-01-15",
+      "gecko_id": "aeroaero-82",
+      "symbol": "AERO"
+    },
+    {
+      "slug": "aeroblue-220",
+      "name": "AeroBlue 220",
+      "category": "Bridge",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 88252906092,
+      "change_7d": 15.2863,
+      "mcap_usd": 40490012997,
+      "listed_at": "2023-04-14",
+      "gecko_id": "aeroblue-220",
+      "symbol": "AERO"
+    },
+    {
+      "slug": "aerodelta-267",
+      "name": "AeroDelta 267",
+      "category": "CDP",
+      "chains": [
+        "Polygon",
+        "Solana"
+      ],
+      "tvl_usd": 546993663433,
+      "change_7d": -13.8937,
+      "mcap_usd": 308707227761,
+      "listed_at": "2020-07-16",
+      "gecko_id": "aerodelta-267",
+      "symbol": "AERO"
+    },
+    {
+      "slug": "aeroecho-288",
+      "name": "AeroEcho 288",
+      "category": "Bridge",
+      "chains": [
+        "Solana",
+        "Avalanche"
+      ],
+      "tvl_usd": 1722190186769,
+      "change_7d": 17.915,
+      "mcap_usd": 766736230798,
+      "listed_at": "2024-03-16",
+      "gecko_id": "aeroecho-288",
+      "symbol": "AERO"
+    },
+    {
+      "slug": "aeroecho-5",
+      "name": "AeroEcho 5",
+      "category": "Yield",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 5532553,
+      "change_7d": 23.4607,
+      "mcap_usd": null,
+      "listed_at": "2020-04-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "aeroflux-246",
+      "name": "AeroFlux 246",
+      "category": "Derivatives",
+      "chains": [
+        "Polygon",
+        "Sui"
+      ],
+      "tvl_usd": 306517901562,
+      "change_7d": -7.6718,
+      "mcap_usd": 456264974926,
+      "listed_at": "2022-07-10",
+      "gecko_id": "aeroflux-246",
+      "symbol": "AERO"
+    },
+    {
+      "slug": "aeroharbor-33",
+      "name": "AeroHarbor 33",
+      "category": "Lending",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 24792177,
+      "change_7d": 8.0948,
+      "mcap_usd": 36859239,
+      "listed_at": "2022-02-11",
+      "gecko_id": "aeroharbor-33",
+      "symbol": "AERO"
+    },
+    {
+      "slug": "aerojade-158",
+      "name": "AeroJade 158",
+      "category": "Payments",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 3795323828,
+      "change_7d": 10.7089,
+      "mcap_usd": 4539882383,
+      "listed_at": "2024-08-12",
+      "gecko_id": "aerojade-158",
+      "symbol": "AERO"
+    },
+    {
+      "slug": "aerolumen-128",
+      "name": "AeroLumen 128",
+      "category": "CDP",
+      "chains": [
+        "BSC",
+        "Sui",
+        "Solana"
+      ],
+      "tvl_usd": 1107892876,
+      "change_7d": 2.1616,
+      "mcap_usd": null,
+      "listed_at": "2023-05-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "aerolumen-235",
+      "name": "AeroLumen 235",
+      "category": "Bridge",
+      "chains": [
+        "Sui",
+        "Solana"
+      ],
+      "tvl_usd": 191460610028,
+      "change_7d": 14.4656,
+      "mcap_usd": 214394259247,
+      "listed_at": "2024-08-14",
+      "gecko_id": "aerolumen-235",
+      "symbol": "AERO"
+    },
+    {
+      "slug": "aeroridge-311",
+      "name": "AeroRidge 311",
+      "category": "Bridge",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 3375929406853,
+      "change_7d": 17.8511,
+      "mcap_usd": 4518102632397,
+      "listed_at": "2023-09-11",
+      "gecko_id": "aeroridge-311",
+      "symbol": "AERO"
+    },
+    {
+      "slug": "aerotide-47",
+      "name": "AeroTide 47",
+      "category": "RWA",
+      "chains": [
+        "Avalanche",
+        "Solana"
+      ],
+      "tvl_usd": 49935410,
+      "change_7d": -6.5331,
+      "mcap_usd": 15435880,
+      "listed_at": "2022-06-10",
+      "gecko_id": "aerotide-47",
+      "symbol": "AERO"
+    },
+    {
+      "slug": "aerotide-7",
+      "name": "AeroTide 7",
+      "category": "Bridge",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 5794839,
+      "change_7d": 18.9059,
+      "mcap_usd": null,
+      "listed_at": "2021-09-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "aerowave-14",
+      "name": "AeroWave 14",
+      "category": "Dexs",
+      "chains": [
+        "Avalanche",
+        "Sui"
+      ],
+      "tvl_usd": 8811639,
+      "change_7d": 21.926,
+      "mcap_usd": null,
+      "listed_at": "2023-03-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "aerowave-245",
+      "name": "AeroWave 245",
+      "category": "Bridge",
+      "chains": [
+        "Base",
+        "Sui"
+      ],
+      "tvl_usd": 248007780904,
+      "change_7d": -4.1738,
+      "mcap_usd": null,
+      "listed_at": "2022-07-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "aeroyield-185",
+      "name": "AeroYield 185",
+      "category": "Derivatives",
+      "chains": [
+        "Polygon",
+        "Solana",
+        "Avalanche"
+      ],
+      "tvl_usd": 12379504682,
+      "change_7d": -4.3787,
+      "mcap_usd": 6415932731,
+      "listed_at": "2020-05-10",
+      "gecko_id": "aeroyield-185",
+      "symbol": "AERO"
+    },
+    {
+      "slug": "aerozen-3",
+      "name": "AeroZen 3",
+      "category": "Dexs",
+      "chains": [
+        "Polygon",
+        "Solana",
+        "Ethereum"
+      ],
+      "tvl_usd": 4784668,
+      "change_7d": -7.9336,
+      "mcap_usd": 7395114,
+      "listed_at": "2021-05-17",
+      "gecko_id": "aerozen-3",
+      "symbol": "AERO"
+    },
+    {
+      "slug": "blueblue-146",
+      "name": "BlueBlue 146",
+      "category": "Payments",
+      "chains": [
+        "Ethereum",
+        "Solana"
+      ],
+      "tvl_usd": 2407789348,
+      "change_7d": -5.0693,
+      "mcap_usd": null,
+      "listed_at": "2023-04-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "bluecore-140",
+      "name": "BlueCore 140",
+      "category": "Bridge",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "Sui"
+      ],
+      "tvl_usd": 2571939797,
+      "change_7d": 13.221,
+      "mcap_usd": null,
+      "listed_at": "2025-08-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "blueflux-78",
+      "name": "BlueFlux 78",
+      "category": "Options",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 152518562,
+      "change_7d": 15.9303,
+      "mcap_usd": null,
+      "listed_at": "2023-01-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "bluegranite-188",
+      "name": "BlueGranite 188",
+      "category": "Bridge",
+      "chains": [
+        "Solana",
+        "Avalanche"
+      ],
+      "tvl_usd": 16385174950,
+      "change_7d": 24.3247,
+      "mcap_usd": 14579865207,
+      "listed_at": "2020-03-14",
+      "gecko_id": "bluegranite-188",
+      "symbol": "BLUE"
+    },
+    {
+      "slug": "bluejade-117",
+      "name": "BlueJade 117",
+      "category": "Dexs",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 1048935515,
+      "change_7d": -8.3769,
+      "mcap_usd": 394618572,
+      "listed_at": "2020-02-15",
+      "gecko_id": "bluejade-117",
+      "symbol": "BLUE"
+    },
+    {
+      "slug": "bluejade-118",
+      "name": "BlueJade 118",
+      "category": "Dexs",
+      "chains": [
+        "Avalanche",
+        "BSC"
+      ],
+      "tvl_usd": 657602567,
+      "change_7d": 17.6355,
+      "mcap_usd": null,
+      "listed_at": "2024-07-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "bluejade-74",
+      "name": "BlueJade 74",
+      "category": "Options",
+      "chains": [
+        "BSC",
+        "Solana"
+      ],
+      "tvl_usd": 111450029,
+      "change_7d": -9.9247,
+      "mcap_usd": null,
+      "listed_at": "2022-09-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "bluekite-305",
+      "name": "BlueKite 305",
+      "category": "Options",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 3606082714882,
+      "change_7d": 17.7846,
+      "mcap_usd": null,
+      "listed_at": "2025-03-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "bluekite-66",
+      "name": "BlueKite 66",
+      "category": "Liquid Staking",
+      "chains": [
+        "Solana",
+        "Avalanche"
+      ],
+      "tvl_usd": 72514002,
+      "change_7d": -2.3542,
+      "mcap_usd": null,
+      "listed_at": "2020-08-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "bluelumen-176",
+      "name": "BlueLumen 176",
+      "category": "Options",
+      "chains": [
+        "Polygon",
+        "Arbitrum"
+      ],
+      "tvl_usd": 13650011907,
+      "change_7d": -13.7209,
+      "mcap_usd": 6956656898,
+      "listed_at": "2025-03-14",
+      "gecko_id": "bluelumen-176",
+      "symbol": "BLUE"
+    },
+    {
+      "slug": "bluelumen-92",
+      "name": "BlueLumen 92",
+      "category": "CDP",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 287870554,
+      "change_7d": -8.6562,
+      "mcap_usd": null,
+      "listed_at": "2024-07-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "blueprime-135",
+      "name": "BluePrime 135",
+      "category": "Dexs",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 2139996949,
+      "change_7d": 13.077,
+      "mcap_usd": 2343270362,
+      "listed_at": "2024-03-12",
+      "gecko_id": "blueprime-135",
+      "symbol": "BLUE"
+    },
+    {
+      "slug": "blueprime-93",
+      "name": "BluePrime 93",
+      "category": "Derivatives",
+      "chains": [
+        "Base",
+        "Solana",
+        "Polygon"
+      ],
+      "tvl_usd": 351746700,
+      "change_7d": 3.6385,
+      "mcap_usd": 378498212,
+      "listed_at": "2022-06-14",
+      "gecko_id": "blueprime-93",
+      "symbol": "BLUE"
+    },
+    {
+      "slug": "bluezen-60",
+      "name": "BlueZen 60",
+      "category": "Bridge",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 61988202,
+      "change_7d": 15.0319,
+      "mcap_usd": null,
+      "listed_at": "2025-07-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "coreaero-155",
+      "name": "CoreAero 155",
+      "category": "Options",
+      "chains": [
+        "Solana",
+        "Avalanche"
+      ],
+      "tvl_usd": 3819844885,
+      "change_7d": -7.5234,
+      "mcap_usd": null,
+      "listed_at": "2021-04-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "coreaero-252",
+      "name": "CoreAero 252",
+      "category": "Payments",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 292147155848,
+      "change_7d": 9.9927,
+      "mcap_usd": 337228034040,
+      "listed_at": "2021-09-13",
+      "gecko_id": "coreaero-252",
+      "symbol": "CORE"
+    },
+    {
+      "slug": "coregranite-145",
+      "name": "CoreGranite 145",
+      "category": "Lending",
+      "chains": [
+        "BSC",
+        "Polygon"
+      ],
+      "tvl_usd": 3793908737,
+      "change_7d": -6.213,
+      "mcap_usd": null,
+      "listed_at": "2023-05-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "coregranite-287",
+      "name": "CoreGranite 287",
+      "category": "CDP",
+      "chains": [
+        "Arbitrum",
+        "BSC",
+        "Avalanche"
+      ],
+      "tvl_usd": 1474232122014,
+      "change_7d": -10.3825,
+      "mcap_usd": 2139922840025,
+      "listed_at": "2023-03-18",
+      "gecko_id": "coregranite-287",
+      "symbol": "CORE"
+    },
+    {
+      "slug": "coregranite-65",
+      "name": "CoreGranite 65",
+      "category": "Dexs",
+      "chains": [
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "tvl_usd": 110278980,
+      "change_7d": 21.8657,
+      "mcap_usd": 44266872,
+      "listed_at": "2021-01-13",
+      "gecko_id": "coregranite-65",
+      "symbol": "CORE"
+    },
+    {
+      "slug": "corejade-13",
+      "name": "CoreJade 13",
+      "category": "Options",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 9025374,
+      "change_7d": 10.5352,
+      "mcap_usd": 13871787,
+      "listed_at": "2023-02-15",
+      "gecko_id": "corejade-13",
+      "symbol": "CORE"
+    },
+    {
+      "slug": "corejade-303",
+      "name": "CoreJade 303",
+      "category": "Payments",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 3320391578784,
+      "change_7d": -10.4312,
+      "mcap_usd": null,
+      "listed_at": "2021-06-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "coremint-250",
+      "name": "CoreMint 250",
+      "category": "Lending",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 347865235142,
+      "change_7d": 12.7109,
+      "mcap_usd": 90033889606,
+      "listed_at": "2023-06-16",
+      "gecko_id": "coremint-250",
+      "symbol": "CORE"
+    },
+    {
+      "slug": "coremint-281",
+      "name": "CoreMint 281",
+      "category": "Options",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 965665677200,
+      "change_7d": 24.0051,
+      "mcap_usd": null,
+      "listed_at": "2022-04-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "coreridge-41",
+      "name": "CoreRidge 41",
+      "category": "Payments",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 38683023,
+      "change_7d": 10.1919,
+      "mcap_usd": 32071055,
+      "listed_at": "2021-03-18",
+      "gecko_id": "coreridge-41",
+      "symbol": "CORE"
+    },
+    {
+      "slug": "corezen-56",
+      "name": "CoreZen 56",
+      "category": "Options",
+      "chains": [
+        "Ethereum",
+        "Base"
+      ],
+      "tvl_usd": 69090295,
+      "change_7d": -0.8456,
+      "mcap_usd": 18981043,
+      "listed_at": "2023-03-14",
+      "gecko_id": "corezen-56",
+      "symbol": "CORE"
+    },
+    {
+      "slug": "deltaaero-244",
+      "name": "DeltaAero 244",
+      "category": "Lending",
+      "chains": [
+        "BSC",
+        "Arbitrum"
+      ],
+      "tvl_usd": 166406761975,
+      "change_7d": 4.9733,
+      "mcap_usd": 232067736719,
+      "listed_at": "2023-04-11",
+      "gecko_id": "deltaaero-244",
+      "symbol": "DELT"
+    },
+    {
+      "slug": "deltaaero-87",
+      "name": "DeltaAero 87",
+      "category": "Derivatives",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 282678478,
+      "change_7d": 8.6185,
+      "mcap_usd": null,
+      "listed_at": "2025-05-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "deltadelta-119",
+      "name": "DeltaDelta 119",
+      "category": "Bridge",
+      "chains": [
+        "Sui",
+        "Base",
+        "Solana"
+      ],
+      "tvl_usd": 689453524,
+      "change_7d": -13.4606,
+      "mcap_usd": 947945687,
+      "listed_at": "2022-04-13",
+      "gecko_id": "deltadelta-119",
+      "symbol": "DELT"
+    },
+    {
+      "slug": "deltaflux-18",
+      "name": "DeltaFlux 18",
+      "category": "CDP",
+      "chains": [
+        "BSC",
+        "Arbitrum"
+      ],
+      "tvl_usd": 11771407,
+      "change_7d": 5.9217,
+      "mcap_usd": 16711981,
+      "listed_at": "2023-09-15",
+      "gecko_id": "deltaflux-18",
+      "symbol": "DELT"
+    },
+    {
+      "slug": "deltagranite-132",
+      "name": "DeltaGranite 132",
+      "category": "Bridge",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 1861270722,
+      "change_7d": -10.2867,
+      "mcap_usd": null,
+      "listed_at": "2025-09-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "deltaion-94",
+      "name": "DeltaIon 94",
+      "category": "CDP",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 250034326,
+      "change_7d": -2.7473,
+      "mcap_usd": 57381180,
+      "listed_at": "2025-02-17",
+      "gecko_id": "deltaion-94",
+      "symbol": "DELT"
+    },
+    {
+      "slug": "deltajade-58",
+      "name": "DeltaJade 58",
+      "category": "Bridge",
+      "chains": [
+        "Base",
+        "Avalanche"
+      ],
+      "tvl_usd": 76545504,
+      "change_7d": -10.5666,
+      "mcap_usd": 93066079,
+      "listed_at": "2024-07-18",
+      "gecko_id": "deltajade-58",
+      "symbol": "DELT"
+    },
+    {
+      "slug": "deltaonyx-243",
+      "name": "DeltaOnyx 243",
+      "category": "Payments",
+      "chains": [
+        "Polygon",
+        "Arbitrum"
+      ],
+      "tvl_usd": 201835704308,
+      "change_7d": -7.1113,
+      "mcap_usd": 177202402331,
+      "listed_at": "2023-05-12",
+      "gecko_id": "deltaonyx-243",
+      "symbol": "DELT"
+    },
+    {
+      "slug": "deltaridge-111",
+      "name": "DeltaRidge 111",
+      "category": "Yield",
+      "chains": [
+        "Arbitrum",
+        "Solana",
+        "Avalanche"
+      ],
+      "tvl_usd": 567642579,
+      "change_7d": 0.9525,
+      "mcap_usd": 606961740,
+      "listed_at": "2022-05-17",
+      "gecko_id": "deltaridge-111",
+      "symbol": "DELT"
+    },
+    {
+      "slug": "deltaridge-172",
+      "name": "DeltaRidge 172",
+      "category": "RWA",
+      "chains": [
+        "Solana",
+        "Ethereum",
+        "Polygon"
+      ],
+      "tvl_usd": 11614585662,
+      "change_7d": -5.165,
+      "mcap_usd": 13664618440,
+      "listed_at": "2023-07-11",
+      "gecko_id": "deltaridge-172",
+      "symbol": "DELT"
+    },
+    {
+      "slug": "deltatide-19",
+      "name": "DeltaTide 19",
+      "category": "RWA",
+      "chains": [
+        "Polygon",
+        "Solana",
+        "BSC"
+      ],
+      "tvl_usd": 13795361,
+      "change_7d": 16.2825,
+      "mcap_usd": 3280177,
+      "listed_at": "2023-04-15",
+      "gecko_id": "deltatide-19",
+      "symbol": "DELT"
+    },
+    {
+      "slug": "deltatide-32",
+      "name": "DeltaTide 32",
+      "category": "Derivatives",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 26417141,
+      "change_7d": -12.7066,
+      "mcap_usd": 37239166,
+      "listed_at": "2022-06-12",
+      "gecko_id": "deltatide-32",
+      "symbol": "DELT"
+    },
+    {
+      "slug": "deltaumbra-10",
+      "name": "DeltaUmbra 10",
+      "category": "Payments",
+      "chains": [
+        "Avalanche"
+      ],
+      "tvl_usd": 5796979,
+      "change_7d": 13.8513,
+      "mcap_usd": 4494731,
+      "listed_at": "2021-09-10",
+      "gecko_id": "deltaumbra-10",
+      "symbol": "DELT"
+    },
+    {
+      "slug": "deltavault-196",
+      "name": "DeltaVault 196",
+      "category": "Derivatives",
+      "chains": [
+        "Sui",
+        "Base",
+        "Solana"
+      ],
+      "tvl_usd": 24474381586,
+      "change_7d": -1.9125,
+      "mcap_usd": 31001651390,
+      "listed_at": "2023-09-18",
+      "gecko_id": "deltavault-196",
+      "symbol": "DELT"
+    },
+    {
+      "slug": "echoblue-152",
+      "name": "EchoBlue 152",
+      "category": "Dexs",
+      "chains": [
+        "BSC",
+        "Polygon"
+      ],
+      "tvl_usd": 5012812741,
+      "change_7d": 16.9357,
+      "mcap_usd": 2949140298,
+      "listed_at": "2025-03-18",
+      "gecko_id": "echoblue-152",
+      "symbol": "ECHO"
+    },
+    {
+      "slug": "echodelta-179",
+      "name": "EchoDelta 179",
+      "category": "Yield",
+      "chains": [
+        "Arbitrum",
+        "Base"
+      ],
+      "tvl_usd": 12913066690,
+      "change_7d": 6.7394,
+      "mcap_usd": null,
+      "listed_at": "2025-09-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "echoecho-108",
+      "name": "EchoEcho 108",
+      "category": "CDP",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 483496638,
+      "change_7d": 5.0346,
+      "mcap_usd": null,
+      "listed_at": "2022-05-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "echokite-49",
+      "name": "EchoKite 49",
+      "category": "Payments",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 39329518,
+      "change_7d": 16.7663,
+      "mcap_usd": 25527976,
+      "listed_at": "2025-09-16",
+      "gecko_id": "echokite-49",
+      "symbol": "ECHO"
+    },
+    {
+      "slug": "echonorth-297",
+      "name": "EchoNorth 297",
+      "category": "CDP",
+      "chains": [
+        "Ethereum",
+        "Avalanche"
+      ],
+      "tvl_usd": 1704397101624,
+      "change_7d": -4.7461,
+      "mcap_usd": null,
+      "listed_at": "2020-01-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "echoprime-315",
+      "name": "EchoPrime 315",
+      "category": "CDP",
+      "chains": [
+        "Sui",
+        "Base",
+        "Arbitrum"
+      ],
+      "tvl_usd": 6170771281836,
+      "change_7d": 20.8172,
+      "mcap_usd": 5433342763734,
+      "listed_at": "2020-03-13",
+      "gecko_id": "echoprime-315",
+      "symbol": "ECHO"
+    },
+    {
+      "slug": "fluxaero-266",
+      "name": "FluxAero 266",
+      "category": "Lending",
+      "chains": [
+        "Sui",
+        "Polygon"
+      ],
+      "tvl_usd": 568339661073,
+      "change_7d": -0.8608,
+      "mcap_usd": null,
+      "listed_at": "2022-01-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "fluxcore-302",
+      "name": "FluxCore 302",
+      "category": "Derivatives",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 2415511751411,
+      "change_7d": -5.1518,
+      "mcap_usd": 1769026211653,
+      "listed_at": "2022-09-16",
+      "gecko_id": "fluxcore-302",
+      "symbol": "FLUX"
+    },
+    {
+      "slug": "fluxion-130",
+      "name": "FluxIon 130",
+      "category": "Yield",
+      "chains": [
+        "Arbitrum",
+        "Sui"
+      ],
+      "tvl_usd": 1984115212,
+      "change_7d": -6.1101,
+      "mcap_usd": null,
+      "listed_at": "2020-09-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "fluxjade-213",
+      "name": "FluxJade 213",
+      "category": "Lending",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 58730295120,
+      "change_7d": 14.4771,
+      "mcap_usd": 22032056191,
+      "listed_at": "2025-03-14",
+      "gecko_id": "fluxjade-213",
+      "symbol": "FLUX"
+    },
+    {
+      "slug": "fluxjade-253",
+      "name": "FluxJade 253",
+      "category": "CDP",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 283554545326,
+      "change_7d": -11.8111,
+      "mcap_usd": 284740900495,
+      "listed_at": "2020-07-18",
+      "gecko_id": "fluxjade-253",
+      "symbol": "FLUX"
+    },
+    {
+      "slug": "fluxkite-274",
+      "name": "FluxKite 274",
+      "category": "CDP",
+      "chains": [
+        "Arbitrum",
+        "Sui",
+        "Solana"
+      ],
+      "tvl_usd": 761520656134,
+      "change_7d": 2.4421,
+      "mcap_usd": 1151693179620,
+      "listed_at": "2021-07-14",
+      "gecko_id": "fluxkite-274",
+      "symbol": "FLUX"
+    },
+    {
+      "slug": "fluxmint-30",
+      "name": "FluxMint 30",
+      "category": "CDP",
+      "chains": [
+        "BSC",
+        "Solana"
+      ],
+      "tvl_usd": 17741855,
+      "change_7d": 21.9826,
+      "mcap_usd": null,
+      "listed_at": "2023-04-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "fluxnorth-35",
+      "name": "FluxNorth 35",
+      "category": "Liquid Staking",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 16732222,
+      "change_7d": -12.0895,
+      "mcap_usd": null,
+      "listed_at": "2020-07-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "fluxquartz-20",
+      "name": "FluxQuartz 20",
+      "category": "CDP",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 13633044,
+      "change_7d": 8.1507,
+      "mcap_usd": 12930305,
+      "listed_at": "2025-05-14",
+      "gecko_id": "fluxquartz-20",
+      "symbol": "FLUX"
+    },
+    {
+      "slug": "fluxtide-239",
+      "name": "FluxTide 239",
+      "category": "Yield",
+      "chains": [
+        "Avalanche"
+      ],
+      "tvl_usd": 232376355232,
+      "change_7d": 10.9211,
+      "mcap_usd": null,
+      "listed_at": "2022-04-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "fluxzen-317",
+      "name": "FluxZen 317",
+      "category": "Bridge",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 4035393886080,
+      "change_7d": -1.5341,
+      "mcap_usd": 3369926431221,
+      "listed_at": "2022-01-14",
+      "gecko_id": "fluxzen-317",
+      "symbol": "FLUX"
+    },
+    {
+      "slug": "granitedelta-129",
+      "name": "GraniteDelta 129",
+      "category": "Bridge",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 1155815091,
+      "change_7d": 11.1491,
+      "mcap_usd": 1591064976,
+      "listed_at": "2020-03-13",
+      "gecko_id": "granitedelta-129",
+      "symbol": "GRAN"
+    },
+    {
+      "slug": "graniteflux-187",
+      "name": "GraniteFlux 187",
+      "category": "Options",
+      "chains": [
+        "Avalanche"
+      ],
+      "tvl_usd": 21116785418,
+      "change_7d": -1.9632,
+      "mcap_usd": 24195288151,
+      "listed_at": "2025-08-10",
+      "gecko_id": "graniteflux-187",
+      "symbol": "GRAN"
+    },
+    {
+      "slug": "graniteflux-197",
+      "name": "GraniteFlux 197",
+      "category": "Lending",
+      "chains": [
+        "Solana",
+        "BSC"
+      ],
+      "tvl_usd": 36710873006,
+      "change_7d": -1.6212,
+      "mcap_usd": null,
+      "listed_at": "2025-08-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "graniteion-221",
+      "name": "GraniteIon 221",
+      "category": "Derivatives",
+      "chains": [
+        "Sui",
+        "Avalanche"
+      ],
+      "tvl_usd": 106678675887,
+      "change_7d": -1.6531,
+      "mcap_usd": 139435149809,
+      "listed_at": "2024-05-17",
+      "gecko_id": "graniteion-221",
+      "symbol": "GRAN"
+    },
+    {
+      "slug": "granitejade-83",
+      "name": "GraniteJade 83",
+      "category": "RWA",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 227534816,
+      "change_7d": -5.476,
+      "mcap_usd": 190922511,
+      "listed_at": "2021-06-18",
+      "gecko_id": "granitejade-83",
+      "symbol": "GRAN"
+    },
+    {
+      "slug": "granitelumen-160",
+      "name": "GraniteLumen 160",
+      "category": "Payments",
+      "chains": [
+        "Avalanche"
+      ],
+      "tvl_usd": 6719158048,
+      "change_7d": -0.7003,
+      "mcap_usd": 2732785288,
+      "listed_at": "2024-01-15",
+      "gecko_id": "granitelumen-160",
+      "symbol": "GRAN"
+    },
+    {
+      "slug": "granitenorth-217",
+      "name": "GraniteNorth 217",
+      "category": "Lending",
+      "chains": [
+        "BSC",
+        "Polygon",
+        "Sui"
+      ],
+      "tvl_usd": 83090645330,
+      "change_7d": -1.4434,
+      "mcap_usd": null,
+      "listed_at": "2025-07-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "graniteprime-164",
+      "name": "GranitePrime 164",
+      "category": "RWA",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 5225588841,
+      "change_7d": 19.4179,
+      "mcap_usd": null,
+      "listed_at": "2022-06-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "graniteridge-259",
+      "name": "GraniteRidge 259",
+      "category": "Derivatives",
+      "chains": [
+        "Solana",
+        "Ethereum"
+      ],
+      "tvl_usd": 509103623451,
+      "change_7d": 20.9208,
+      "mcap_usd": null,
+      "listed_at": "2020-01-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "granitesolar-283",
+      "name": "GraniteSolar 283",
+      "category": "Payments",
+      "chains": [
+        "Base",
+        "BSC"
+      ],
+      "tvl_usd": 1583632346785,
+      "change_7d": -6.2625,
+      "mcap_usd": null,
+      "listed_at": "2024-08-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "granitetide-211",
+      "name": "GraniteTide 211",
+      "category": "Bridge",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 39850296044,
+      "change_7d": 19.9845,
+      "mcap_usd": null,
+      "listed_at": "2023-07-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "granitetide-228",
+      "name": "GraniteTide 228",
+      "category": "Yield",
+      "chains": [
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "tvl_usd": 143015007979,
+      "change_7d": 19.7364,
+      "mcap_usd": 67336155980,
+      "listed_at": "2024-03-11",
+      "gecko_id": "granitetide-228",
+      "symbol": "GRAN"
+    },
+    {
+      "slug": "granitewave-218",
+      "name": "GraniteWave 218",
+      "category": "Lending",
+      "chains": [
+        "Base",
+        "Solana"
+      ],
+      "tvl_usd": 62409832858,
+      "change_7d": -13.8048,
+      "mcap_usd": null,
+      "listed_at": "2024-09-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "graniteyield-104",
+      "name": "GraniteYield 104",
+      "category": "Yield",
+      "chains": [
+        "Avalanche",
+        "Base"
+      ],
+      "tvl_usd": 413121880,
+      "change_7d": 16.6533,
+      "mcap_usd": null,
+      "listed_at": "2021-01-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "graniteyield-54",
+      "name": "GraniteYield 54",
+      "category": "Dexs",
+      "chains": [
+        "Arbitrum",
+        "Solana"
+      ],
+      "tvl_usd": 49215556,
+      "change_7d": 9.0384,
+      "mcap_usd": 47158483,
+      "listed_at": "2024-07-16",
+      "gecko_id": "graniteyield-54",
+      "symbol": "GRAN"
+    },
+    {
+      "slug": "granitezen-70",
+      "name": "GraniteZen 70",
+      "category": "Yield",
+      "chains": [
+        "Base",
+        "Polygon"
+      ],
+      "tvl_usd": 105808142,
+      "change_7d": 14.0089,
+      "mcap_usd": 59997751,
+      "listed_at": "2021-05-18",
+      "gecko_id": "granitezen-70",
+      "symbol": "GRAN"
+    },
+    {
+      "slug": "granitezen-73",
+      "name": "GraniteZen 73",
+      "category": "Derivatives",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 117791068,
+      "change_7d": 24.0059,
+      "mcap_usd": 185531797,
+      "listed_at": "2020-06-14",
+      "gecko_id": "granitezen-73",
+      "symbol": "GRAN"
+    },
+    {
+      "slug": "harborecho-27",
+      "name": "HarborEcho 27",
+      "category": "Dexs",
+      "chains": [
+        "Solana",
+        "Base"
+      ],
+      "tvl_usd": 18146623,
+      "change_7d": -9.5256,
+      "mcap_usd": null,
+      "listed_at": "2021-05-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harborion-45",
+      "name": "HarborIon 45",
+      "category": "RWA",
+      "chains": [
+        "Base",
+        "Sui"
+      ],
+      "tvl_usd": 26803236,
+      "change_7d": 2.6058,
+      "mcap_usd": 12670924,
+      "listed_at": "2022-08-10",
+      "gecko_id": "harborion-45",
+      "symbol": "HARB"
+    },
+    {
+      "slug": "harborjade-295",
+      "name": "HarborJade 295",
+      "category": "Yield",
+      "chains": [
+        "Avalanche",
+        "Polygon"
+      ],
+      "tvl_usd": 2318888562740,
+      "change_7d": 19.761,
+      "mcap_usd": null,
+      "listed_at": "2020-08-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harborlumen-115",
+      "name": "HarborLumen 115",
+      "category": "Dexs",
+      "chains": [
+        "Sui",
+        "BSC"
+      ],
+      "tvl_usd": 1010815387,
+      "change_7d": 6.9984,
+      "mcap_usd": 1491024640,
+      "listed_at": "2020-07-17",
+      "gecko_id": "harborlumen-115",
+      "symbol": "HARB"
+    },
+    {
+      "slug": "harborlumen-264",
+      "name": "HarborLumen 264",
+      "category": "Dexs",
+      "chains": [
+        "Base",
+        "Polygon",
+        "Sui"
+      ],
+      "tvl_usd": 402756065796,
+      "change_7d": 21.5107,
+      "mcap_usd": 106750079257,
+      "listed_at": "2023-01-13",
+      "gecko_id": "harborlumen-264",
+      "symbol": "HARB"
+    },
+    {
+      "slug": "harboronyx-183",
+      "name": "HarborOnyx 183",
+      "category": "Yield",
+      "chains": [
+        "Solana",
+        "Base",
+        "Arbitrum"
+      ],
+      "tvl_usd": 18795962808,
+      "change_7d": 9.34,
+      "mcap_usd": 14449517547,
+      "listed_at": "2024-03-11",
+      "gecko_id": "harboronyx-183",
+      "symbol": "HARB"
+    },
+    {
+      "slug": "harboronyx-260",
+      "name": "HarborOnyx 260",
+      "category": "Lending",
+      "chains": [
+        "Arbitrum",
+        "Polygon",
+        "BSC"
+      ],
+      "tvl_usd": 500817380188,
+      "change_7d": 6.3988,
+      "mcap_usd": 549792732664,
+      "listed_at": "2020-09-12",
+      "gecko_id": "harboronyx-260",
+      "symbol": "HARB"
+    },
+    {
+      "slug": "harborprime-294",
+      "name": "HarborPrime 294",
+      "category": "Yield",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 2701720787497,
+      "change_7d": 20.232,
+      "mcap_usd": null,
+      "listed_at": "2023-03-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harborprime-299",
+      "name": "HarborPrime 299",
+      "category": "CDP",
+      "chains": [
+        "Sui",
+        "Solana",
+        "Avalanche"
+      ],
+      "tvl_usd": 3268992622186,
+      "change_7d": -12.2882,
+      "mcap_usd": null,
+      "listed_at": "2020-04-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harborquartz-96",
+      "name": "HarborQuartz 96",
+      "category": "Payments",
+      "chains": [
+        "Avalanche",
+        "BSC"
+      ],
+      "tvl_usd": 344689919,
+      "change_7d": 17.3875,
+      "mcap_usd": null,
+      "listed_at": "2020-02-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harbortide-151",
+      "name": "HarborTide 151",
+      "category": "CDP",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 4495308398,
+      "change_7d": 7.7048,
+      "mcap_usd": 1842989208,
+      "listed_at": "2023-09-14",
+      "gecko_id": "harbortide-151",
+      "symbol": "HARB"
+    },
+    {
+      "slug": "harborumbra-21",
+      "name": "HarborUmbra 21",
+      "category": "CDP",
+      "chains": [
+        "Ethereum",
+        "Sui"
+      ],
+      "tvl_usd": 12462211,
+      "change_7d": 5.1454,
+      "mcap_usd": 9952740,
+      "listed_at": "2020-06-15",
+      "gecko_id": "harborumbra-21",
+      "symbol": "HARB"
+    },
+    {
+      "slug": "harborvault-208",
+      "name": "HarborVault 208",
+      "category": "Options",
+      "chains": [
+        "Arbitrum",
+        "Base"
+      ],
+      "tvl_usd": 60742450371,
+      "change_7d": 12.7408,
+      "mcap_usd": 73891148899,
+      "listed_at": "2021-08-16",
+      "gecko_id": "harborvault-208",
+      "symbol": "HARB"
+    },
+    {
+      "slug": "harborvault-280",
+      "name": "HarborVault 280",
+      "category": "Lending",
+      "chains": [
+        "Polygon",
+        "Ethereum"
+      ],
+      "tvl_usd": 1335351418850,
+      "change_7d": 14.4205,
+      "mcap_usd": null,
+      "listed_at": "2024-05-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harborwave-205",
+      "name": "HarborWave 205",
+      "category": "Lending",
+      "chains": [
+        "Solana",
+        "Ethereum"
+      ],
+      "tvl_usd": 51906766244,
+      "change_7d": 20.7615,
+      "mcap_usd": null,
+      "listed_at": "2024-05-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harborzen-99",
+      "name": "HarborZen 99",
+      "category": "Payments",
+      "chains": [
+        "Avalanche",
+        "Polygon",
+        "Solana"
+      ],
+      "tvl_usd": 331747843,
+      "change_7d": -1.4558,
+      "mcap_usd": 70731472,
+      "listed_at": "2025-09-10",
+      "gecko_id": "harborzen-99",
+      "symbol": "HARB"
+    },
+    {
+      "slug": "ionecho-63",
+      "name": "IonEcho 63",
+      "category": "Derivatives",
+      "chains": [
+        "Ethereum",
+        "BSC"
+      ],
+      "tvl_usd": 99241622,
+      "change_7d": 10.8613,
+      "mcap_usd": 66021993,
+      "listed_at": "2025-08-14",
+      "gecko_id": "ionecho-63",
+      "symbol": "IONE"
+    },
+    {
+      "slug": "ionkite-304",
+      "name": "IonKite 304",
+      "category": "Payments",
+      "chains": [
+        "Ethereum",
+        "BSC",
+        "Arbitrum"
+      ],
+      "tvl_usd": 4002025502803,
+      "change_7d": 9.4486,
+      "mcap_usd": null,
+      "listed_at": "2021-05-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ionmint-46",
+      "name": "IonMint 46",
+      "category": "Payments",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 35353939,
+      "change_7d": 10.4209,
+      "mcap_usd": 22332090,
+      "listed_at": "2025-04-18",
+      "gecko_id": "ionmint-46",
+      "symbol": "IONM"
+    },
+    {
+      "slug": "ionnorth-75",
+      "name": "IonNorth 75",
+      "category": "Bridge",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 118476516,
+      "change_7d": 6.8471,
+      "mcap_usd": null,
+      "listed_at": "2022-09-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "iononyx-238",
+      "name": "IonOnyx 238",
+      "category": "Dexs",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 142239748970,
+      "change_7d": -12.4204,
+      "mcap_usd": null,
+      "listed_at": "2022-05-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ionprime-207",
+      "name": "IonPrime 207",
+      "category": "RWA",
+      "chains": [
+        "Arbitrum",
+        "Base"
+      ],
+      "tvl_usd": 44738361538,
+      "change_7d": -5.2315,
+      "mcap_usd": null,
+      "listed_at": "2023-09-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ionridge-134",
+      "name": "IonRidge 134",
+      "category": "Dexs",
+      "chains": [
+        "Solana",
+        "Avalanche"
+      ],
+      "tvl_usd": 1887113314,
+      "change_7d": 12.1994,
+      "mcap_usd": null,
+      "listed_at": "2025-04-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ionridge-157",
+      "name": "IonRidge 157",
+      "category": "Payments",
+      "chains": [
+        "Avalanche"
+      ],
+      "tvl_usd": 5914962899,
+      "change_7d": 22.7918,
+      "mcap_usd": 9222365214,
+      "listed_at": "2020-03-17",
+      "gecko_id": "ionridge-157",
+      "symbol": "IONR"
+    },
+    {
+      "slug": "ionumbra-242",
+      "name": "IonUmbra 242",
+      "category": "Liquid Staking",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 274197226417,
+      "change_7d": -5.8007,
+      "mcap_usd": null,
+      "listed_at": "2023-08-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ionyield-169",
+      "name": "IonYield 169",
+      "category": "Derivatives",
+      "chains": [
+        "Polygon",
+        "BSC"
+      ],
+      "tvl_usd": 6908082105,
+      "change_7d": -10.8583,
+      "mcap_usd": null,
+      "listed_at": "2022-05-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ionzen-138",
+      "name": "IonZen 138",
+      "category": "Derivatives",
+      "chains": [
+        "BSC",
+        "Sui",
+        "Ethereum"
+      ],
+      "tvl_usd": 2654192071,
+      "change_7d": 5.941,
+      "mcap_usd": null,
+      "listed_at": "2024-02-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "jadedelta-168",
+      "name": "JadeDelta 168",
+      "category": "Lending",
+      "chains": [
+        "Base",
+        "BSC"
+      ],
+      "tvl_usd": 9024770803,
+      "change_7d": 11.5277,
+      "mcap_usd": 9334009820,
+      "listed_at": "2020-05-16",
+      "gecko_id": "jadedelta-168",
+      "symbol": "JADE"
+    },
+    {
+      "slug": "jadegranite-123",
+      "name": "JadeGranite 123",
+      "category": "Liquid Staking",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 907559461,
+      "change_7d": 8.6772,
+      "mcap_usd": null,
+      "listed_at": "2023-05-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "jadegranite-80",
+      "name": "JadeGranite 80",
+      "category": "Payments",
+      "chains": [
+        "BSC",
+        "Ethereum"
+      ],
+      "tvl_usd": 175843631,
+      "change_7d": -8.3184,
+      "mcap_usd": null,
+      "listed_at": "2025-02-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "jadeion-142",
+      "name": "JadeIon 142",
+      "category": "CDP",
+      "chains": [
+        "BSC",
+        "Avalanche"
+      ],
+      "tvl_usd": 3262784657,
+      "change_7d": -1.3969,
+      "mcap_usd": 4703784707,
+      "listed_at": "2022-01-16",
+      "gecko_id": "jadeion-142",
+      "symbol": "JADE"
+    },
+    {
+      "slug": "jadejade-81",
+      "name": "JadeJade 81",
+      "category": "RWA",
+      "chains": [
+        "Base",
+        "BSC"
+      ],
+      "tvl_usd": 131819045,
+      "change_7d": -12.5165,
+      "mcap_usd": null,
+      "listed_at": "2025-01-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "jadeonyx-278",
+      "name": "JadeOnyx 278",
+      "category": "Liquid Staking",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 1050947632493,
+      "change_7d": -6.7907,
+      "mcap_usd": null,
+      "listed_at": "2025-03-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "jadeprime-165",
+      "name": "JadePrime 165",
+      "category": "Dexs",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 7697943338,
+      "change_7d": -2.926,
+      "mcap_usd": null,
+      "listed_at": "2022-06-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "jadeprime-64",
+      "name": "JadePrime 64",
+      "category": "RWA",
+      "chains": [
+        "Base",
+        "Avalanche",
+        "Polygon"
+      ],
+      "tvl_usd": 86849047,
+      "change_7d": -6.695,
+      "mcap_usd": null,
+      "listed_at": "2021-04-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "jadesolar-124",
+      "name": "JadeSolar 124",
+      "category": "RWA",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 1457111463,
+      "change_7d": -14.9624,
+      "mcap_usd": null,
+      "listed_at": "2022-08-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "jadesolar-40",
+      "name": "JadeSolar 40",
+      "category": "CDP",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 31987610,
+      "change_7d": 1.9044,
+      "mcap_usd": null,
+      "listed_at": "2025-03-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "jadeumbra-219",
+      "name": "JadeUmbra 219",
+      "category": "Dexs",
+      "chains": [
+        "Base",
+        "Sui"
+      ],
+      "tvl_usd": 79959773770,
+      "change_7d": 14.5979,
+      "mcap_usd": 51818192202,
+      "listed_at": "2022-09-12",
+      "gecko_id": "jadeumbra-219",
+      "symbol": "JADE"
+    },
+    {
+      "slug": "jadeumbra-240",
+      "name": "JadeUmbra 240",
+      "category": "CDP",
+      "chains": [
+        "Ethereum",
+        "BSC",
+        "Polygon"
+      ],
+      "tvl_usd": 164828989576,
+      "change_7d": 18.4987,
+      "mcap_usd": null,
+      "listed_at": "2021-02-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "jadevault-190",
+      "name": "JadeVault 190",
+      "category": "Bridge",
+      "chains": [
+        "BSC",
+        "Arbitrum",
+        "Sui"
+      ],
+      "tvl_usd": 15363523770,
+      "change_7d": 6.6975,
+      "mcap_usd": null,
+      "listed_at": "2024-02-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "jadeyield-273",
+      "name": "JadeYield 273",
+      "category": "Options",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 787346806001,
+      "change_7d": -14.8571,
+      "mcap_usd": 451551557429,
+      "listed_at": "2021-08-11",
+      "gecko_id": "jadeyield-273",
+      "symbol": "JADE"
+    },
+    {
+      "slug": "kiteaero-201",
+      "name": "KiteAero 201",
+      "category": "Dexs",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 37980163025,
+      "change_7d": 21.7432,
+      "mcap_usd": 35144385048,
+      "listed_at": "2023-08-18",
+      "gecko_id": "kiteaero-201",
+      "symbol": "KITE"
+    },
+    {
+      "slug": "kiteblue-204",
+      "name": "KiteBlue 204",
+      "category": "RWA",
+      "chains": [
+        "Avalanche"
+      ],
+      "tvl_usd": 41589732307,
+      "change_7d": -11.6906,
+      "mcap_usd": null,
+      "listed_at": "2025-09-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "kitedelta-181",
+      "name": "KiteDelta 181",
+      "category": "RWA",
+      "chains": [
+        "Ethereum",
+        "Sui"
+      ],
+      "tvl_usd": 18484492547,
+      "change_7d": 24.2848,
+      "mcap_usd": null,
+      "listed_at": "2022-07-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "kitedelta-254",
+      "name": "KiteDelta 254",
+      "category": "Liquid Staking",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 458052842400,
+      "change_7d": 24.0244,
+      "mcap_usd": 258897295443,
+      "listed_at": "2021-08-12",
+      "gecko_id": "kitedelta-254",
+      "symbol": "KITE"
+    },
+    {
+      "slug": "kiteecho-195",
+      "name": "KiteEcho 195",
+      "category": "Options",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 21558251787,
+      "change_7d": 9.7871,
+      "mcap_usd": null,
+      "listed_at": "2025-03-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "kiteharbor-90",
+      "name": "KiteHarbor 90",
+      "category": "Liquid Staking",
+      "chains": [
+        "Arbitrum",
+        "BSC",
+        "Avalanche"
+      ],
+      "tvl_usd": 302161319,
+      "change_7d": -13.2773,
+      "mcap_usd": 386696651,
+      "listed_at": "2023-05-13",
+      "gecko_id": "kiteharbor-90",
+      "symbol": "KITE"
+    },
+    {
+      "slug": "kiteonyx-2",
+      "name": "KiteOnyx 2",
+      "category": "CDP",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 4069608,
+      "change_7d": 19.0934,
+      "mcap_usd": 4132633,
+      "listed_at": "2025-04-12",
+      "gecko_id": "kiteonyx-2",
+      "symbol": "KITE"
+    },
+    {
+      "slug": "kiteprime-248",
+      "name": "KitePrime 248",
+      "category": "Yield",
+      "chains": [
+        "Avalanche",
+        "Ethereum"
+      ],
+      "tvl_usd": 194696622640,
+      "change_7d": 21.1852,
+      "mcap_usd": 247429230274,
+      "listed_at": "2025-03-11",
+      "gecko_id": "kiteprime-248",
+      "symbol": "KITE"
+    },
+    {
+      "slug": "kitetide-120",
+      "name": "KiteTide 120",
+      "category": "CDP",
+      "chains": [
+        "Sui",
+        "Arbitrum"
+      ],
+      "tvl_usd": 867667326,
+      "change_7d": 14.2727,
+      "mcap_usd": 463994830,
+      "listed_at": "2025-08-10",
+      "gecko_id": "kitetide-120",
+      "symbol": "KITE"
+    },
+    {
+      "slug": "kitetide-143",
+      "name": "KiteTide 143",
+      "category": "CDP",
+      "chains": [
+        "Sui",
+        "Polygon",
+        "Base"
+      ],
+      "tvl_usd": 3423407256,
+      "change_7d": -10.8131,
+      "mcap_usd": 1470943522,
+      "listed_at": "2023-04-10",
+      "gecko_id": "kitetide-143",
+      "symbol": "KITE"
+    },
+    {
+      "slug": "kitetide-316",
+      "name": "KiteTide 316",
+      "category": "RWA",
+      "chains": [
+        "Avalanche"
+      ],
+      "tvl_usd": 5341783702164,
+      "change_7d": 13.2995,
+      "mcap_usd": null,
+      "listed_at": "2023-06-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "lumenblue-43",
+      "name": "LumenBlue 43",
+      "category": "CDP",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 37076029,
+      "change_7d": -10.9423,
+      "mcap_usd": 44761557,
+      "listed_at": "2023-02-14",
+      "gecko_id": "lumenblue-43",
+      "symbol": "LUME"
+    },
+    {
+      "slug": "lumenecho-34",
+      "name": "LumenEcho 34",
+      "category": "Dexs",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 27206304,
+      "change_7d": -13.5044,
+      "mcap_usd": null,
+      "listed_at": "2021-06-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "lumenharbor-319",
+      "name": "LumenHarbor 319",
+      "category": "Bridge",
+      "chains": [
+        "Arbitrum",
+        "Base"
+      ],
+      "tvl_usd": 5959483728260,
+      "change_7d": 5.4606,
+      "mcap_usd": null,
+      "listed_at": "2021-06-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "lumenkite-31",
+      "name": "LumenKite 31",
+      "category": "Options",
+      "chains": [
+        "Arbitrum",
+        "Polygon",
+        "Base"
+      ],
+      "tvl_usd": 16854815,
+      "change_7d": -8.0065,
+      "mcap_usd": 20781765,
+      "listed_at": "2024-06-10",
+      "gecko_id": "lumenkite-31",
+      "symbol": "LUME"
+    },
+    {
+      "slug": "lumenmint-37",
+      "name": "LumenMint 37",
+      "category": "Yield",
+      "chains": [
+        "Sui",
+        "Avalanche"
+      ],
+      "tvl_usd": 32949470,
+      "change_7d": 5.2887,
+      "mcap_usd": 41980423,
+      "listed_at": "2023-05-11",
+      "gecko_id": "lumenmint-37",
+      "symbol": "LUME"
+    },
+    {
+      "slug": "lumennorth-249",
+      "name": "LumenNorth 249",
+      "category": "Dexs",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 269993518448,
+      "change_7d": -0.9627,
+      "mcap_usd": null,
+      "listed_at": "2020-06-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "lumenquartz-12",
+      "name": "LumenQuartz 12",
+      "category": "RWA",
+      "chains": [
+        "Avalanche"
+      ],
+      "tvl_usd": 6347022,
+      "change_7d": -0.7756,
+      "mcap_usd": null,
+      "listed_at": "2024-03-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "lumenquartz-8",
+      "name": "LumenQuartz 8",
+      "category": "Lending",
+      "chains": [
+        "Ethereum",
+        "Sui"
+      ],
+      "tvl_usd": 6640082,
+      "change_7d": 3.0413,
+      "mcap_usd": null,
+      "listed_at": "2020-07-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "lumenridge-0",
+      "name": "LumenRidge 0",
+      "category": "CDP",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 5547581,
+      "change_7d": 7.661,
+      "mcap_usd": null,
+      "listed_at": "2020-05-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "lumenvault-121",
+      "name": "LumenVault 121",
+      "category": "Liquid Staking",
+      "chains": [
+        "Arbitrum",
+        "Avalanche"
+      ],
+      "tvl_usd": 1213732446,
+      "change_7d": -13.4141,
+      "mcap_usd": null,
+      "listed_at": "2024-02-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "lumenyield-116",
+      "name": "LumenYield 116",
+      "category": "Dexs",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 709237128,
+      "change_7d": 20.8108,
+      "mcap_usd": 761040907,
+      "listed_at": "2023-08-13",
+      "gecko_id": "lumenyield-116",
+      "symbol": "LUME"
+    },
+    {
+      "slug": "lumenzen-279",
+      "name": "LumenZen 279",
+      "category": "Options",
+      "chains": [
+        "Solana",
+        "Ethereum",
+        "Sui"
+      ],
+      "tvl_usd": 818354121815,
+      "change_7d": -7.5678,
+      "mcap_usd": null,
+      "listed_at": "2024-03-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mintaero-103",
+      "name": "MintAero 103",
+      "category": "Options",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 451804098,
+      "change_7d": -9.0563,
+      "mcap_usd": null,
+      "listed_at": "2023-06-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mintflux-232",
+      "name": "MintFlux 232",
+      "category": "RWA",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 144020238275,
+      "change_7d": 17.0782,
+      "mcap_usd": null,
+      "listed_at": "2023-07-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mintjade-137",
+      "name": "MintJade 137",
+      "category": "Payments",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 2545336302,
+      "change_7d": 10.3515,
+      "mcap_usd": null,
+      "listed_at": "2023-06-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mintjade-76",
+      "name": "MintJade 76",
+      "category": "Payments",
+      "chains": [
+        "Polygon",
+        "Avalanche"
+      ],
+      "tvl_usd": 181017988,
+      "change_7d": 23.6756,
+      "mcap_usd": 193251870,
+      "listed_at": "2025-07-10",
+      "gecko_id": "mintjade-76",
+      "symbol": "MINT"
+    },
+    {
+      "slug": "mintkite-289",
+      "name": "MintKite 289",
+      "category": "Options",
+      "chains": [
+        "Avalanche",
+        "Ethereum"
+      ],
+      "tvl_usd": 1441708350958,
+      "change_7d": 18.317,
+      "mcap_usd": 1272458089593,
+      "listed_at": "2023-03-17",
+      "gecko_id": "mintkite-289",
+      "symbol": "MINT"
+    },
+    {
+      "slug": "mintnorth-150",
+      "name": "MintNorth 150",
+      "category": "Dexs",
+      "chains": [
+        "Base",
+        "Ethereum"
+      ],
+      "tvl_usd": 3606083857,
+      "change_7d": 20.8337,
+      "mcap_usd": 1818522133,
+      "listed_at": "2025-04-10",
+      "gecko_id": "mintnorth-150",
+      "symbol": "MINT"
+    },
+    {
+      "slug": "mintridge-300",
+      "name": "MintRidge 300",
+      "category": "Dexs",
+      "chains": [
+        "BSC",
+        "Avalanche"
+      ],
+      "tvl_usd": 2855481660705,
+      "change_7d": 11.8568,
+      "mcap_usd": 1603351950497,
+      "listed_at": "2024-04-16",
+      "gecko_id": "mintridge-300",
+      "symbol": "MINT"
+    },
+    {
+      "slug": "mintwave-177",
+      "name": "MintWave 177",
+      "category": "Yield",
+      "chains": [
+        "Arbitrum",
+        "Avalanche",
+        "Sui"
+      ],
+      "tvl_usd": 13794201012,
+      "change_7d": -3.0205,
+      "mcap_usd": null,
+      "listed_at": "2022-01-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mintwave-298",
+      "name": "MintWave 298",
+      "category": "Derivatives",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 2691464330690,
+      "change_7d": 6.5167,
+      "mcap_usd": 1975048072397,
+      "listed_at": "2023-02-10",
+      "gecko_id": "mintwave-298",
+      "symbol": "MINT"
+    },
+    {
+      "slug": "northaero-133",
+      "name": "NorthAero 133",
+      "category": "Lending",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 2091119659,
+      "change_7d": 7.1899,
+      "mcap_usd": 1856248479,
+      "listed_at": "2021-01-12",
+      "gecko_id": "northaero-133",
+      "symbol": "NORT"
+    },
+    {
+      "slug": "northaero-17",
+      "name": "NorthAero 17",
+      "category": "Dexs",
+      "chains": [
+        "Arbitrum",
+        "Sui"
+      ],
+      "tvl_usd": 12395323,
+      "change_7d": 15.5127,
+      "mcap_usd": 18731932,
+      "listed_at": "2022-04-14",
+      "gecko_id": "northaero-17",
+      "symbol": "NORT"
+    },
+    {
+      "slug": "northblue-114",
+      "name": "NorthBlue 114",
+      "category": "Derivatives",
+      "chains": [
+        "Base",
+        "Avalanche"
+      ],
+      "tvl_usd": 862019556,
+      "change_7d": 6.4214,
+      "mcap_usd": 957812010,
+      "listed_at": "2024-05-18",
+      "gecko_id": "northblue-114",
+      "symbol": "NORT"
+    },
+    {
+      "slug": "northgranite-110",
+      "name": "NorthGranite 110",
+      "category": "Lending",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 760698315,
+      "change_7d": -3.3018,
+      "mcap_usd": null,
+      "listed_at": "2023-02-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "northion-86",
+      "name": "NorthIon 86",
+      "category": "Yield",
+      "chains": [
+        "Solana",
+        "BSC"
+      ],
+      "tvl_usd": 157804010,
+      "change_7d": 2.242,
+      "mcap_usd": null,
+      "listed_at": "2021-01-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "northjade-237",
+      "name": "NorthJade 237",
+      "category": "Lending",
+      "chains": [
+        "BSC",
+        "Ethereum"
+      ],
+      "tvl_usd": 119506186586,
+      "change_7d": 4.649,
+      "mcap_usd": null,
+      "listed_at": "2021-01-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "northlumen-290",
+      "name": "NorthLumen 290",
+      "category": "Lending",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 1704976422864,
+      "change_7d": 0.5312,
+      "mcap_usd": null,
+      "listed_at": "2024-05-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "northmint-191",
+      "name": "NorthMint 191",
+      "category": "Payments",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 20156512678,
+      "change_7d": 22.6651,
+      "mcap_usd": null,
+      "listed_at": "2022-09-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "northnorth-223",
+      "name": "NorthNorth 223",
+      "category": "Liquid Staking",
+      "chains": [
+        "Solana",
+        "Avalanche"
+      ],
+      "tvl_usd": 89638165013,
+      "change_7d": -3.9874,
+      "mcap_usd": null,
+      "listed_at": "2025-07-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "northprime-234",
+      "name": "NorthPrime 234",
+      "category": "Dexs",
+      "chains": [
+        "Avalanche",
+        "Arbitrum"
+      ],
+      "tvl_usd": 153096483808,
+      "change_7d": 12.1927,
+      "mcap_usd": 209576679348,
+      "listed_at": "2023-01-12",
+      "gecko_id": "northprime-234",
+      "symbol": "NORT"
+    },
+    {
+      "slug": "northprime-263",
+      "name": "NorthPrime 263",
+      "category": "Liquid Staking",
+      "chains": [
+        "Base",
+        "Ethereum",
+        "BSC"
+      ],
+      "tvl_usd": 663224683891,
+      "change_7d": 24.9899,
+      "mcap_usd": null,
+      "listed_at": "2023-01-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "northquartz-261",
+      "name": "NorthQuartz 261",
+      "category": "Options",
+      "chains": [
+        "Base",
+        "Solana"
+      ],
+      "tvl_usd": 361118405992,
+      "change_7d": -8.3803,
+      "mcap_usd": 225486532467,
+      "listed_at": "2023-04-14",
+      "gecko_id": "northquartz-261",
+      "symbol": "NORT"
+    },
+    {
+      "slug": "northquartz-314",
+      "name": "NorthQuartz 314",
+      "category": "Payments",
+      "chains": [
+        "Ethereum",
+        "Solana"
+      ],
+      "tvl_usd": 5709046945240,
+      "change_7d": 13.2554,
+      "mcap_usd": null,
+      "listed_at": "2021-05-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "northvault-109",
+      "name": "NorthVault 109",
+      "category": "Dexs",
+      "chains": [
+        "Arbitrum",
+        "Solana"
+      ],
+      "tvl_usd": 445637312,
+      "change_7d": -9.1418,
+      "mcap_usd": null,
+      "listed_at": "2021-04-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "northyield-216",
+      "name": "NorthYield 216",
+      "category": "Dexs",
+      "chains": [
+        "Ethereum",
+        "Avalanche"
+      ],
+      "tvl_usd": 71305471874,
+      "change_7d": 18.445,
+      "mcap_usd": null,
+      "listed_at": "2025-02-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "onyxecho-131",
+      "name": "OnyxEcho 131",
+      "category": "CDP",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 1332727366,
+      "change_7d": -9.0604,
+      "mcap_usd": null,
+      "listed_at": "2022-05-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "onyxjade-88",
+      "name": "OnyxJade 88",
+      "category": "Payments",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 295353605,
+      "change_7d": 9.1796,
+      "mcap_usd": null,
+      "listed_at": "2021-04-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "onyxonyx-180",
+      "name": "OnyxOnyx 180",
+      "category": "Lending",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 13647970364,
+      "change_7d": -4.197,
+      "mcap_usd": 5975097175,
+      "listed_at": "2024-02-13",
+      "gecko_id": "onyxonyx-180",
+      "symbol": "ONYX"
+    },
+    {
+      "slug": "onyxonyx-51",
+      "name": "OnyxOnyx 51",
+      "category": "Bridge",
+      "chains": [
+        "BSC",
+        "Arbitrum",
+        "Solana"
+      ],
+      "tvl_usd": 59301927,
+      "change_7d": 0.5702,
+      "mcap_usd": 16116704,
+      "listed_at": "2025-09-16",
+      "gecko_id": "onyxonyx-51",
+      "symbol": "ONYX"
+    },
+    {
+      "slug": "onyxprime-127",
+      "name": "OnyxPrime 127",
+      "category": "Dexs",
+      "chains": [
+        "Arbitrum",
+        "Polygon"
+      ],
+      "tvl_usd": 1015936015,
+      "change_7d": 14.8409,
+      "mcap_usd": 370717384,
+      "listed_at": "2023-08-16",
+      "gecko_id": "onyxprime-127",
+      "symbol": "ONYX"
+    },
+    {
+      "slug": "onyxprime-53",
+      "name": "OnyxPrime 53",
+      "category": "Options",
+      "chains": [
+        "Sui",
+        "Avalanche",
+        "Arbitrum"
+      ],
+      "tvl_usd": 40323185,
+      "change_7d": 20.2197,
+      "mcap_usd": 59132646,
+      "listed_at": "2020-04-14",
+      "gecko_id": "onyxprime-53",
+      "symbol": "ONYX"
+    },
+    {
+      "slug": "onyxquartz-198",
+      "name": "OnyxQuartz 198",
+      "category": "Dexs",
+      "chains": [
+        "Sui",
+        "Avalanche",
+        "Ethereum"
+      ],
+      "tvl_usd": 33127288229,
+      "change_7d": 15.9156,
+      "mcap_usd": 25611480496,
+      "listed_at": "2023-01-14",
+      "gecko_id": "onyxquartz-198",
+      "symbol": "ONYX"
+    },
+    {
+      "slug": "onyxsolar-310",
+      "name": "OnyxSolar 310",
+      "category": "CDP",
+      "chains": [
+        "Avalanche"
+      ],
+      "tvl_usd": 3732907902003,
+      "change_7d": -13.4168,
+      "mcap_usd": 5100044310349,
+      "listed_at": "2024-04-11",
+      "gecko_id": "onyxsolar-310",
+      "symbol": "ONYX"
+    },
+    {
+      "slug": "onyxtide-161",
+      "name": "OnyxTide 161",
+      "category": "Options",
+      "chains": [
+        "Solana",
+        "Polygon"
+      ],
+      "tvl_usd": 6566451732,
+      "change_7d": 13.4983,
+      "mcap_usd": 9237075550,
+      "listed_at": "2022-09-18",
+      "gecko_id": "onyxtide-161",
+      "symbol": "ONYX"
+    },
+    {
+      "slug": "primeaero-256",
+      "name": "PrimeAero 256",
+      "category": "Bridge",
+      "chains": [
+        "BSC",
+        "Sui"
+      ],
+      "tvl_usd": 443242589711,
+      "change_7d": -10.2133,
+      "mcap_usd": 585257115631,
+      "listed_at": "2025-07-11",
+      "gecko_id": "primeaero-256",
+      "symbol": "PRIM"
+    },
+    {
+      "slug": "primegranite-141",
+      "name": "PrimeGranite 141",
+      "category": "Derivatives",
+      "chains": [
+        "Polygon",
+        "Sui"
+      ],
+      "tvl_usd": 2349120967,
+      "change_7d": -7.6728,
+      "mcap_usd": 2922225291,
+      "listed_at": "2023-09-13",
+      "gecko_id": "primegranite-141",
+      "symbol": "PRIM"
+    },
+    {
+      "slug": "primegranite-52",
+      "name": "PrimeGranite 52",
+      "category": "RWA",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "Avalanche"
+      ],
+      "tvl_usd": 44158337,
+      "change_7d": 10.9946,
+      "mcap_usd": null,
+      "listed_at": "2021-03-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "primeharbor-269",
+      "name": "PrimeHarbor 269",
+      "category": "RWA",
+      "chains": [
+        "Ethereum",
+        "BSC"
+      ],
+      "tvl_usd": 778793067564,
+      "change_7d": 9.1306,
+      "mcap_usd": null,
+      "listed_at": "2023-04-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "primejade-229",
+      "name": "PrimeJade 229",
+      "category": "RWA",
+      "chains": [
+        "Ethereum",
+        "Sui"
+      ],
+      "tvl_usd": 86951252508,
+      "change_7d": -8.9088,
+      "mcap_usd": null,
+      "listed_at": "2020-07-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "primelumen-226",
+      "name": "PrimeLumen 226",
+      "category": "Liquid Staking",
+      "chains": [
+        "Avalanche",
+        "Sui"
+      ],
+      "tvl_usd": 104825313293,
+      "change_7d": 17.2035,
+      "mcap_usd": 150740972745,
+      "listed_at": "2024-04-11",
+      "gecko_id": "primelumen-226",
+      "symbol": "PRIM"
+    },
+    {
+      "slug": "primelumen-227",
+      "name": "PrimeLumen 227",
+      "category": "Bridge",
+      "chains": [
+        "Avalanche",
+        "BSC"
+      ],
+      "tvl_usd": 87184183410,
+      "change_7d": -6.6037,
+      "mcap_usd": null,
+      "listed_at": "2020-01-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "primeonyx-282",
+      "name": "PrimeOnyx 282",
+      "category": "CDP",
+      "chains": [
+        "Solana",
+        "Ethereum"
+      ],
+      "tvl_usd": 1020182184696,
+      "change_7d": -8.7077,
+      "mcap_usd": null,
+      "listed_at": "2024-02-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "primetide-59",
+      "name": "PrimeTide 59",
+      "category": "Lending",
+      "chains": [
+        "Sui",
+        "BSC",
+        "Ethereum"
+      ],
+      "tvl_usd": 59722491,
+      "change_7d": 5.0143,
+      "mcap_usd": 68813616,
+      "listed_at": "2021-07-12",
+      "gecko_id": "primetide-59",
+      "symbol": "PRIM"
+    },
+    {
+      "slug": "primeumbra-26",
+      "name": "PrimeUmbra 26",
+      "category": "Payments",
+      "chains": [
+        "Base",
+        "Polygon"
+      ],
+      "tvl_usd": 15185179,
+      "change_7d": 16.7027,
+      "mcap_usd": null,
+      "listed_at": "2021-01-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "primewave-230",
+      "name": "PrimeWave 230",
+      "category": "Bridge",
+      "chains": [
+        "BSC",
+        "Avalanche"
+      ],
+      "tvl_usd": 102097233168,
+      "change_7d": -13.7899,
+      "mcap_usd": null,
+      "listed_at": "2021-04-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "primezen-162",
+      "name": "PrimeZen 162",
+      "category": "Bridge",
+      "chains": [
+        "Sui",
+        "BSC"
+      ],
+      "tvl_usd": 8105573961,
+      "change_7d": 19.5789,
+      "mcap_usd": 4510000989,
+      "listed_at": "2022-08-16",
+      "gecko_id": "primezen-162",
+      "symbol": "PRIM"
+    },
+    {
+      "slug": "quartzblue-1",
+      "name": "QuartzBlue 1",
+      "category": "Options",
+      "chains": [
+        "Avalanche"
+      ],
+      "tvl_usd": 4016719,
+      "change_7d": -5.5904,
+      "mcap_usd": 5992940,
+      "listed_at": "2024-05-10",
+      "gecko_id": "quartzblue-1",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartzblue-84",
+      "name": "QuartzBlue 84",
+      "category": "Dexs",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 199813394,
+      "change_7d": -13.3719,
+      "mcap_usd": 83252399,
+      "listed_at": "2024-09-15",
+      "gecko_id": "quartzblue-84",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartzflux-147",
+      "name": "QuartzFlux 147",
+      "category": "Derivatives",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 2724283454,
+      "change_7d": 21.6131,
+      "mcap_usd": 3468377822,
+      "listed_at": "2022-08-12",
+      "gecko_id": "quartzflux-147",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartzgranite-23",
+      "name": "QuartzGranite 23",
+      "category": "Yield",
+      "chains": [
+        "Base",
+        "BSC"
+      ],
+      "tvl_usd": 17269698,
+      "change_7d": -10.1558,
+      "mcap_usd": 9251760,
+      "listed_at": "2025-09-11",
+      "gecko_id": "quartzgranite-23",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartzion-199",
+      "name": "QuartzIon 199",
+      "category": "CDP",
+      "chains": [
+        "Base",
+        "Polygon"
+      ],
+      "tvl_usd": 24741709127,
+      "change_7d": 8.8158,
+      "mcap_usd": 7909308292,
+      "listed_at": "2023-02-10",
+      "gecko_id": "quartzion-199",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartzjade-268",
+      "name": "QuartzJade 268",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 852326909643,
+      "change_7d": -10.7416,
+      "mcap_usd": 802427299731,
+      "listed_at": "2025-03-18",
+      "gecko_id": "quartzjade-268",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartzmint-154",
+      "name": "QuartzMint 154",
+      "category": "Derivatives",
+      "chains": [
+        "Sui",
+        "Arbitrum"
+      ],
+      "tvl_usd": 5613618696,
+      "change_7d": 0.8898,
+      "mcap_usd": null,
+      "listed_at": "2023-07-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "quartzmint-224",
+      "name": "QuartzMint 224",
+      "category": "RWA",
+      "chains": [
+        "Ethereum",
+        "Solana"
+      ],
+      "tvl_usd": 87168039879,
+      "change_7d": 22.4808,
+      "mcap_usd": null,
+      "listed_at": "2020-03-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "quartzonyx-312",
+      "name": "QuartzOnyx 312",
+      "category": "Derivatives",
+      "chains": [
+        "Base",
+        "Avalanche"
+      ],
+      "tvl_usd": 4334727672796,
+      "change_7d": 22.1057,
+      "mcap_usd": 6070566559510,
+      "listed_at": "2022-02-15",
+      "gecko_id": "quartzonyx-312",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartzonyx-69",
+      "name": "QuartzOnyx 69",
+      "category": "Derivatives",
+      "chains": [
+        "Sui",
+        "Base"
+      ],
+      "tvl_usd": 74392213,
+      "change_7d": 24.6715,
+      "mcap_usd": 58244434,
+      "listed_at": "2024-03-11",
+      "gecko_id": "quartzonyx-69",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartzprime-101",
+      "name": "QuartzPrime 101",
+      "category": "Lending",
+      "chains": [
+        "Arbitrum",
+        "Polygon"
+      ],
+      "tvl_usd": 347794763,
+      "change_7d": -8.6822,
+      "mcap_usd": 458692231,
+      "listed_at": "2023-07-16",
+      "gecko_id": "quartzprime-101",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartzridge-186",
+      "name": "QuartzRidge 186",
+      "category": "RWA",
+      "chains": [
+        "BSC",
+        "Ethereum",
+        "Avalanche"
+      ],
+      "tvl_usd": 23167334048,
+      "change_7d": 23.7539,
+      "mcap_usd": 31239068078,
+      "listed_at": "2020-06-10",
+      "gecko_id": "quartzridge-186",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartzridge-225",
+      "name": "QuartzRidge 225",
+      "category": "CDP",
+      "chains": [
+        "Avalanche",
+        "BSC"
+      ],
+      "tvl_usd": 89252764760,
+      "change_7d": -12.8735,
+      "mcap_usd": null,
+      "listed_at": "2023-06-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "quartzsolar-222",
+      "name": "QuartzSolar 222",
+      "category": "Bridge",
+      "chains": [
+        "Base",
+        "BSC"
+      ],
+      "tvl_usd": 74753314166,
+      "change_7d": -12.3332,
+      "mcap_usd": 50569414372,
+      "listed_at": "2022-03-17",
+      "gecko_id": "quartzsolar-222",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartztide-200",
+      "name": "QuartzTide 200",
+      "category": "Yield",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 37227387424,
+      "change_7d": 12.6414,
+      "mcap_usd": 46538753102,
+      "listed_at": "2022-06-13",
+      "gecko_id": "quartztide-200",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartzumbra-284",
+      "name": "QuartzUmbra 284",
+      "category": "Dexs",
+      "chains": [
+        "Avalanche",
+        "Ethereum"
+      ],
+      "tvl_usd": 1388884751372,
+      "change_7d": 23.3063,
+      "mcap_usd": null,
+      "listed_at": "2022-06-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "quartzvault-306",
+      "name": "QuartzVault 306",
+      "category": "Derivatives",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 4114005795251,
+      "change_7d": 19.2715,
+      "mcap_usd": 4613139881735,
+      "listed_at": "2020-07-15",
+      "gecko_id": "quartzvault-306",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "quartzyield-251",
+      "name": "QuartzYield 251",
+      "category": "Derivatives",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 405564542371,
+      "change_7d": 19.6122,
+      "mcap_usd": 363775379173,
+      "listed_at": "2021-04-13",
+      "gecko_id": "quartzyield-251",
+      "symbol": "QUAR"
+    },
+    {
+      "slug": "ridgecore-247",
+      "name": "RidgeCore 247",
+      "category": "Options",
+      "chains": [
+        "Arbitrum",
+        "Sui"
+      ],
+      "tvl_usd": 305528322485,
+      "change_7d": -5.6924,
+      "mcap_usd": 173784129181,
+      "listed_at": "2025-05-12",
+      "gecko_id": "ridgecore-247",
+      "symbol": "RIDG"
+    },
+    {
+      "slug": "ridgekite-233",
+      "name": "RidgeKite 233",
+      "category": "RWA",
+      "chains": [
+        "Solana",
+        "Ethereum",
+        "Polygon"
+      ],
+      "tvl_usd": 109721636101,
+      "change_7d": 8.4962,
+      "mcap_usd": 30222584396,
+      "listed_at": "2020-09-14",
+      "gecko_id": "ridgekite-233",
+      "symbol": "RIDG"
+    },
+    {
+      "slug": "ridgelumen-97",
+      "name": "RidgeLumen 97",
+      "category": "Payments",
+      "chains": [
+        "Ethereum",
+        "BSC"
+      ],
+      "tvl_usd": 310284621,
+      "change_7d": -11.466,
+      "mcap_usd": null,
+      "listed_at": "2020-09-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ridgeonyx-61",
+      "name": "RidgeOnyx 61",
+      "category": "Bridge",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 60027613,
+      "change_7d": 9.806,
+      "mcap_usd": null,
+      "listed_at": "2023-06-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ridgequartz-291",
+      "name": "RidgeQuartz 291",
+      "category": "Derivatives",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 1613374235695,
+      "change_7d": 22.8852,
+      "mcap_usd": 327595049003,
+      "listed_at": "2024-02-17",
+      "gecko_id": "ridgequartz-291",
+      "symbol": "RIDG"
+    },
+    {
+      "slug": "ridgeridge-136",
+      "name": "RidgeRidge 136",
+      "category": "CDP",
+      "chains": [
+        "Arbitrum",
+        "Ethereum",
+        "Polygon"
+      ],
+      "tvl_usd": 2549335403,
+      "change_7d": -0.588,
+      "mcap_usd": 850913492,
+      "listed_at": "2020-08-13",
+      "gecko_id": "ridgeridge-136",
+      "symbol": "RIDG"
+    },
+    {
+      "slug": "ridgeyield-182",
+      "name": "RidgeYield 182",
+      "category": "Liquid Staking",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 14421035855,
+      "change_7d": 14.4012,
+      "mcap_usd": null,
+      "listed_at": "2023-01-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "solarflux-126",
+      "name": "SolarFlux 126",
+      "category": "Bridge",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 1007395652,
+      "change_7d": -0.4757,
+      "mcap_usd": 664042897,
+      "listed_at": "2025-03-11",
+      "gecko_id": "solarflux-126",
+      "symbol": "SOLA"
+    },
+    {
+      "slug": "solargranite-193",
+      "name": "SolarGranite 193",
+      "category": "CDP",
+      "chains": [
+        "Polygon",
+        "Ethereum"
+      ],
+      "tvl_usd": 25165750414,
+      "change_7d": 3.1885,
+      "mcap_usd": 8527840541,
+      "listed_at": "2024-05-14",
+      "gecko_id": "solargranite-193",
+      "symbol": "SOLA"
+    },
+    {
+      "slug": "solargranite-236",
+      "name": "SolarGranite 236",
+      "category": "Liquid Staking",
+      "chains": [
+        "BSC",
+        "Ethereum"
+      ],
+      "tvl_usd": 210649256822,
+      "change_7d": 14.9405,
+      "mcap_usd": null,
+      "listed_at": "2021-01-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "solarion-102",
+      "name": "SolarIon 102",
+      "category": "Yield",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 319385902,
+      "change_7d": 1.6979,
+      "mcap_usd": 430100190,
+      "listed_at": "2023-08-14",
+      "gecko_id": "solarion-102",
+      "symbol": "SOLA"
+    },
+    {
+      "slug": "solarion-42",
+      "name": "SolarIon 42",
+      "category": "Liquid Staking",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 35075428,
+      "change_7d": -12.2717,
+      "mcap_usd": null,
+      "listed_at": "2023-06-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "solarjade-175",
+      "name": "SolarJade 175",
+      "category": "Liquid Staking",
+      "chains": [
+        "Sui",
+        "Avalanche",
+        "Polygon"
+      ],
+      "tvl_usd": 11496013616,
+      "change_7d": -10.9287,
+      "mcap_usd": null,
+      "listed_at": "2024-01-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "solarjade-265",
+      "name": "SolarJade 265",
+      "category": "Derivatives",
+      "chains": [
+        "Avalanche",
+        "Ethereum"
+      ],
+      "tvl_usd": 566825419514,
+      "change_7d": 0.2171,
+      "mcap_usd": 777198225071,
+      "listed_at": "2023-03-12",
+      "gecko_id": "solarjade-265",
+      "symbol": "SOLA"
+    },
+    {
+      "slug": "solarnorth-166",
+      "name": "SolarNorth 166",
+      "category": "CDP",
+      "chains": [
+        "Arbitrum",
+        "Sui",
+        "Base"
+      ],
+      "tvl_usd": 8804624320,
+      "change_7d": 12.5115,
+      "mcap_usd": null,
+      "listed_at": "2020-01-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "solarridge-277",
+      "name": "SolarRidge 277",
+      "category": "CDP",
+      "chains": [
+        "Sui",
+        "Ethereum"
+      ],
+      "tvl_usd": 1121780819678,
+      "change_7d": 12.5413,
+      "mcap_usd": null,
+      "listed_at": "2023-01-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "solarsolar-122",
+      "name": "SolarSolar 122",
+      "category": "Lending",
+      "chains": [
+        "Base",
+        "Arbitrum"
+      ],
+      "tvl_usd": 1281409434,
+      "change_7d": -2.6749,
+      "mcap_usd": null,
+      "listed_at": "2020-07-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "solarwave-50",
+      "name": "SolarWave 50",
+      "category": "Bridge",
+      "chains": [
+        "Base",
+        "Sui"
+      ],
+      "tvl_usd": 37601342,
+      "change_7d": -4.7487,
+      "mcap_usd": 32542969,
+      "listed_at": "2022-07-16",
+      "gecko_id": "solarwave-50",
+      "symbol": "SOLA"
+    },
+    {
+      "slug": "solarzen-72",
+      "name": "SolarZen 72",
+      "category": "Lending",
+      "chains": [
+        "Avalanche",
+        "Base"
+      ],
+      "tvl_usd": 88863902,
+      "change_7d": -12.8479,
+      "mcap_usd": 27402153,
+      "listed_at": "2023-01-17",
+      "gecko_id": "solarzen-72",
+      "symbol": "SOLA"
+    },
+    {
+      "slug": "tideaero-296",
+      "name": "TideAero 296",
+      "category": "Liquid Staking",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 1678232915990,
+      "change_7d": 14.9472,
+      "mcap_usd": 815233675643,
+      "listed_at": "2025-07-10",
+      "gecko_id": "tideaero-296",
+      "symbol": "TIDE"
+    },
+    {
+      "slug": "tideaero-62",
+      "name": "TideAero 62",
+      "category": "CDP",
+      "chains": [
+        "Avalanche"
+      ],
+      "tvl_usd": 92028030,
+      "change_7d": 22.6062,
+      "mcap_usd": null,
+      "listed_at": "2022-03-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "tideblue-194",
+      "name": "TideBlue 194",
+      "category": "Derivatives",
+      "chains": [
+        "BSC",
+        "Sui",
+        "Polygon"
+      ],
+      "tvl_usd": 30761133359,
+      "change_7d": -4.4387,
+      "mcap_usd": 33221420403,
+      "listed_at": "2025-04-16",
+      "gecko_id": "tideblue-194",
+      "symbol": "TIDE"
+    },
+    {
+      "slug": "tidecore-36",
+      "name": "TideCore 36",
+      "category": "Payments",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 21801983,
+      "change_7d": 16.3524,
+      "mcap_usd": 30405335,
+      "listed_at": "2022-04-12",
+      "gecko_id": "tidecore-36",
+      "symbol": "TIDE"
+    },
+    {
+      "slug": "tidedelta-125",
+      "name": "TideDelta 125",
+      "category": "Yield",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 1009731122,
+      "change_7d": -8.3774,
+      "mcap_usd": 588800349,
+      "listed_at": "2021-09-18",
+      "gecko_id": "tidedelta-125",
+      "symbol": "TIDE"
+    },
+    {
+      "slug": "tidegranite-212",
+      "name": "TideGranite 212",
+      "category": "Payments",
+      "chains": [
+        "Sui",
+        "Avalanche",
+        "Solana"
+      ],
+      "tvl_usd": 48877076605,
+      "change_7d": 5.9846,
+      "mcap_usd": null,
+      "listed_at": "2021-03-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "tidekite-77",
+      "name": "TideKite 77",
+      "category": "Lending",
+      "chains": [
+        "Avalanche",
+        "Sui",
+        "Polygon"
+      ],
+      "tvl_usd": 110182105,
+      "change_7d": 6.4735,
+      "mcap_usd": 131026726,
+      "listed_at": "2025-07-16",
+      "gecko_id": "tidekite-77",
+      "symbol": "TIDE"
+    },
+    {
+      "slug": "tidelumen-209",
+      "name": "TideLumen 209",
+      "category": "Derivatives",
+      "chains": [
+        "Solana",
+        "Sui"
+      ],
+      "tvl_usd": 36038278241,
+      "change_7d": -7.8904,
+      "mcap_usd": null,
+      "listed_at": "2023-03-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "tidenorth-202",
+      "name": "TideNorth 202",
+      "category": "RWA",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 28859901443,
+      "change_7d": -14.5535,
+      "mcap_usd": null,
+      "listed_at": "2023-05-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "tidequartz-71",
+      "name": "TideQuartz 71",
+      "category": "Derivatives",
+      "chains": [
+        "Avalanche",
+        "BSC",
+        "Sui"
+      ],
+      "tvl_usd": 97432437,
+      "change_7d": -11.2389,
+      "mcap_usd": null,
+      "listed_at": "2025-07-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "tidesolar-107",
+      "name": "TideSolar 107",
+      "category": "Yield",
+      "chains": [
+        "Polygon",
+        "Solana"
+      ],
+      "tvl_usd": 692612134,
+      "change_7d": 12.2734,
+      "mcap_usd": null,
+      "listed_at": "2022-05-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "tidesolar-257",
+      "name": "TideSolar 257",
+      "category": "Liquid Staking",
+      "chains": [
+        "Sui",
+        "Arbitrum"
+      ],
+      "tvl_usd": 500729750926,
+      "change_7d": 11.6811,
+      "mcap_usd": 340430331844,
+      "listed_at": "2025-03-13",
+      "gecko_id": "tidesolar-257",
+      "symbol": "TIDE"
+    },
+    {
+      "slug": "tideumbra-173",
+      "name": "TideUmbra 173",
+      "category": "CDP",
+      "chains": [
+        "Avalanche",
+        "Arbitrum"
+      ],
+      "tvl_usd": 9142414230,
+      "change_7d": 6.9068,
+      "mcap_usd": null,
+      "listed_at": "2020-01-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "tidevault-171",
+      "name": "TideVault 171",
+      "category": "Bridge",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 8813212839,
+      "change_7d": -12.5127,
+      "mcap_usd": 12425847709,
+      "listed_at": "2025-09-18",
+      "gecko_id": "tidevault-171",
+      "symbol": "TIDE"
+    },
+    {
+      "slug": "tidewave-309",
+      "name": "TideWave 309",
+      "category": "Yield",
+      "chains": [
+        "BSC",
+        "Avalanche"
+      ],
+      "tvl_usd": 3659743918846,
+      "change_7d": 2.7948,
+      "mcap_usd": 1953089150969,
+      "listed_at": "2023-02-10",
+      "gecko_id": "tidewave-309",
+      "symbol": "TIDE"
+    },
+    {
+      "slug": "tideyield-112",
+      "name": "TideYield 112",
+      "category": "Dexs",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 546777339,
+      "change_7d": -6.2003,
+      "mcap_usd": null,
+      "listed_at": "2022-06-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "tideyield-159",
+      "name": "TideYield 159",
+      "category": "Payments",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 5146214356,
+      "change_7d": 8.2115,
+      "mcap_usd": 6114486424,
+      "listed_at": "2022-01-18",
+      "gecko_id": "tideyield-159",
+      "symbol": "TIDE"
+    },
+    {
+      "slug": "tidezen-203",
+      "name": "TideZen 203",
+      "category": "CDP",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 39685193769,
+      "change_7d": -12.1703,
+      "mcap_usd": null,
+      "listed_at": "2021-08-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "umbraecho-153",
+      "name": "UmbraEcho 153",
+      "category": "RWA",
+      "chains": [
+        "Avalanche",
+        "Arbitrum"
+      ],
+      "tvl_usd": 5444292344,
+      "change_7d": -2.639,
+      "mcap_usd": null,
+      "listed_at": "2024-05-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "umbraecho-301",
+      "name": "UmbraEcho 301",
+      "category": "Liquid Staking",
+      "chains": [
+        "Arbitrum",
+        "BSC"
+      ],
+      "tvl_usd": 3440182655848,
+      "change_7d": 20.9346,
+      "mcap_usd": 2696114066716,
+      "listed_at": "2021-02-13",
+      "gecko_id": "umbraecho-301",
+      "symbol": "UMBR"
+    },
+    {
+      "slug": "umbragranite-105",
+      "name": "UmbraGranite 105",
+      "category": "Liquid Staking",
+      "chains": [
+        "Ethereum",
+        "Base"
+      ],
+      "tvl_usd": 382832467,
+      "change_7d": 9.8552,
+      "mcap_usd": null,
+      "listed_at": "2024-04-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "umbraharbor-15",
+      "name": "UmbraHarbor 15",
+      "category": "CDP",
+      "chains": [
+        "Ethereum",
+        "Polygon"
+      ],
+      "tvl_usd": 10347184,
+      "change_7d": 10.4353,
+      "mcap_usd": 8817890,
+      "listed_at": "2021-04-13",
+      "gecko_id": "umbraharbor-15",
+      "symbol": "UMBR"
+    },
+    {
+      "slug": "umbraharbor-156",
+      "name": "UmbraHarbor 156",
+      "category": "Liquid Staking",
+      "chains": [
+        "Arbitrum",
+        "Base"
+      ],
+      "tvl_usd": 4593836789,
+      "change_7d": 0.1058,
+      "mcap_usd": 7207248730,
+      "listed_at": "2021-08-12",
+      "gecko_id": "umbraharbor-156",
+      "symbol": "UMBR"
+    },
+    {
+      "slug": "umbranorth-113",
+      "name": "UmbraNorth 113",
+      "category": "Derivatives",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 873973826,
+      "change_7d": -12.3867,
+      "mcap_usd": 1302905676,
+      "listed_at": "2025-04-13",
+      "gecko_id": "umbranorth-113",
+      "symbol": "UMBR"
+    },
+    {
+      "slug": "umbraonyx-95",
+      "name": "UmbraOnyx 95",
+      "category": "Dexs",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 417218097,
+      "change_7d": -9.5897,
+      "mcap_usd": null,
+      "listed_at": "2023-01-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "umbraquartz-272",
+      "name": "UmbraQuartz 272",
+      "category": "Derivatives",
+      "chains": [
+        "Polygon",
+        "Arbitrum"
+      ],
+      "tvl_usd": 558782233736,
+      "change_7d": 9.2718,
+      "mcap_usd": 240578921405,
+      "listed_at": "2023-02-17",
+      "gecko_id": "umbraquartz-272",
+      "symbol": "UMBR"
+    },
+    {
+      "slug": "umbrasolar-189",
+      "name": "UmbraSolar 189",
+      "category": "Derivatives",
+      "chains": [
+        "Base",
+        "Avalanche",
+        "Ethereum"
+      ],
+      "tvl_usd": 25247340059,
+      "change_7d": -0.275,
+      "mcap_usd": 8108405446,
+      "listed_at": "2021-05-13",
+      "gecko_id": "umbrasolar-189",
+      "symbol": "UMBR"
+    },
+    {
+      "slug": "umbrasolar-292",
+      "name": "UmbraSolar 292",
+      "category": "Lending",
+      "chains": [
+        "Solana",
+        "Arbitrum"
+      ],
+      "tvl_usd": 1648373220700,
+      "change_7d": 12.7301,
+      "mcap_usd": 2003794060476,
+      "listed_at": "2020-09-17",
+      "gecko_id": "umbrasolar-292",
+      "symbol": "UMBR"
+    },
+    {
+      "slug": "umbraumbra-139",
+      "name": "UmbraUmbra 139",
+      "category": "Yield",
+      "chains": [
+        "Solana",
+        "Sui"
+      ],
+      "tvl_usd": 1907745619,
+      "change_7d": 11.5658,
+      "mcap_usd": 2927124727,
+      "listed_at": "2024-03-18",
+      "gecko_id": "umbraumbra-139",
+      "symbol": "UMBR"
+    },
+    {
+      "slug": "umbrawave-98",
+      "name": "UmbraWave 98",
+      "category": "Derivatives",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 362654434,
+      "change_7d": 10.5316,
+      "mcap_usd": 269217757,
+      "listed_at": "2024-07-11",
+      "gecko_id": "umbrawave-98",
+      "symbol": "UMBR"
+    },
+    {
+      "slug": "vaultecho-106",
+      "name": "VaultEcho 106",
+      "category": "Lending",
+      "chains": [
+        "Arbitrum",
+        "Sui"
+      ],
+      "tvl_usd": 673326983,
+      "change_7d": 0.447,
+      "mcap_usd": null,
+      "listed_at": "2025-05-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "vaultecho-271",
+      "name": "VaultEcho 271",
+      "category": "Derivatives",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 828955398250,
+      "change_7d": -5.1737,
+      "mcap_usd": 800572113336,
+      "listed_at": "2022-05-18",
+      "gecko_id": "vaultecho-271",
+      "symbol": "VAUL"
+    },
+    {
+      "slug": "vaultecho-318",
+      "name": "VaultEcho 318",
+      "category": "Dexs",
+      "chains": [
+        "Avalanche"
+      ],
+      "tvl_usd": 7204086935826,
+      "change_7d": 18.5746,
+      "mcap_usd": 5699744754456,
+      "listed_at": "2024-06-12",
+      "gecko_id": "vaultecho-318",
+      "symbol": "VAUL"
+    },
+    {
+      "slug": "vaultflux-174",
+      "name": "VaultFlux 174",
+      "category": "Options",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 8765176716,
+      "change_7d": 6.3788,
+      "mcap_usd": null,
+      "listed_at": "2023-07-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "vaultjade-286",
+      "name": "VaultJade 286",
+      "category": "Yield",
+      "chains": [
+        "Polygon",
+        "Ethereum",
+        "Arbitrum"
+      ],
+      "tvl_usd": 1775765586893,
+      "change_7d": -2.858,
+      "mcap_usd": 2298971470020,
+      "listed_at": "2024-07-18",
+      "gecko_id": "vaultjade-286",
+      "symbol": "VAUL"
+    },
+    {
+      "slug": "vaultmint-22",
+      "name": "VaultMint 22",
+      "category": "Payments",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 9969959,
+      "change_7d": -14.3476,
+      "mcap_usd": 5181971,
+      "listed_at": "2023-07-11",
+      "gecko_id": "vaultmint-22",
+      "symbol": "VAUL"
+    },
+    {
+      "slug": "vaultonyx-167",
+      "name": "VaultOnyx 167",
+      "category": "Liquid Staking",
+      "chains": [
+        "Solana",
+        "Ethereum"
+      ],
+      "tvl_usd": 5672509880,
+      "change_7d": -14.4987,
+      "mcap_usd": null,
+      "listed_at": "2021-08-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "vaultridge-313",
+      "name": "VaultRidge 313",
+      "category": "Liquid Staking",
+      "chains": [
+        "Solana",
+        "Polygon",
+        "Avalanche"
+      ],
+      "tvl_usd": 5233213470466,
+      "change_7d": 11.0433,
+      "mcap_usd": 4246741501411,
+      "listed_at": "2022-09-16",
+      "gecko_id": "vaultridge-313",
+      "symbol": "VAUL"
+    },
+    {
+      "slug": "vaultridge-57",
+      "name": "VaultRidge 57",
+      "category": "Bridge",
+      "chains": [
+        "Ethereum",
+        "Solana",
+        "BSC"
+      ],
+      "tvl_usd": 47425777,
+      "change_7d": 12.1824,
+      "mcap_usd": null,
+      "listed_at": "2024-03-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "vaultumbra-25",
+      "name": "VaultUmbra 25",
+      "category": "Liquid Staking",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 16120433,
+      "change_7d": -11.9637,
+      "mcap_usd": null,
+      "listed_at": "2022-07-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "vaultyield-163",
+      "name": "VaultYield 163",
+      "category": "Dexs",
+      "chains": [
+        "Base",
+        "Polygon",
+        "Avalanche"
+      ],
+      "tvl_usd": 8291103511,
+      "change_7d": -4.8958,
+      "mcap_usd": 10385817912,
+      "listed_at": "2021-03-17",
+      "gecko_id": "vaultyield-163",
+      "symbol": "VAUL"
+    },
+    {
+      "slug": "waveblue-67",
+      "name": "WaveBlue 67",
+      "category": "Dexs",
+      "chains": [
+        "BSC",
+        "Solana"
+      ],
+      "tvl_usd": 83107718,
+      "change_7d": -12.0908,
+      "mcap_usd": 115383773,
+      "listed_at": "2024-08-16",
+      "gecko_id": "waveblue-67",
+      "symbol": "WAVE"
+    },
+    {
+      "slug": "wavedelta-270",
+      "name": "WaveDelta 270",
+      "category": "Options",
+      "chains": [
+        "Base",
+        "Arbitrum"
+      ],
+      "tvl_usd": 832949670307,
+      "change_7d": 22.0065,
+      "mcap_usd": null,
+      "listed_at": "2021-04-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "waveflux-24",
+      "name": "WaveFlux 24",
+      "category": "Yield",
+      "chains": [
+        "Sui",
+        "Base"
+      ],
+      "tvl_usd": 10317567,
+      "change_7d": 6.1457,
+      "mcap_usd": 12854986,
+      "listed_at": "2025-08-13",
+      "gecko_id": "waveflux-24",
+      "symbol": "WAVE"
+    },
+    {
+      "slug": "wavejade-307",
+      "name": "WaveJade 307",
+      "category": "Liquid Staking",
+      "chains": [
+        "Avalanche",
+        "Base",
+        "Solana"
+      ],
+      "tvl_usd": 3600192537452,
+      "change_7d": -6.7875,
+      "mcap_usd": 3459741810046,
+      "listed_at": "2025-03-16",
+      "gecko_id": "wavejade-307",
+      "symbol": "WAVE"
+    },
+    {
+      "slug": "wavekite-255",
+      "name": "WaveKite 255",
+      "category": "Derivatives",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 481239451617,
+      "change_7d": 17.9837,
+      "mcap_usd": null,
+      "listed_at": "2020-01-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "wavelumen-100",
+      "name": "WaveLumen 100",
+      "category": "Derivatives",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 483877408,
+      "change_7d": 3.3284,
+      "mcap_usd": 321255471,
+      "listed_at": "2023-07-17",
+      "gecko_id": "wavelumen-100",
+      "symbol": "WAVE"
+    },
+    {
+      "slug": "wavelumen-276",
+      "name": "WaveLumen 276",
+      "category": "Yield",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 1090195974898,
+      "change_7d": -8.5314,
+      "mcap_usd": 1614713936202,
+      "listed_at": "2021-02-12",
+      "gecko_id": "wavelumen-276",
+      "symbol": "WAVE"
+    },
+    {
+      "slug": "wavelumen-4",
+      "name": "WaveLumen 4",
+      "category": "Derivatives",
+      "chains": [
+        "BSC",
+        "Arbitrum"
+      ],
+      "tvl_usd": 4699152,
+      "change_7d": -6.8536,
+      "mcap_usd": null,
+      "listed_at": "2022-01-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "wavemint-11",
+      "name": "WaveMint 11",
+      "category": "Derivatives",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 9770707,
+      "change_7d": 2.2439,
+      "mcap_usd": null,
+      "listed_at": "2025-04-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "wavemint-192",
+      "name": "WaveMint 192",
+      "category": "Lending",
+      "chains": [
+        "Ethereum",
+        "Solana",
+        "Avalanche"
+      ],
+      "tvl_usd": 20282132360,
+      "change_7d": 11.8248,
+      "mcap_usd": null,
+      "listed_at": "2025-06-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "wavemint-89",
+      "name": "WaveMint 89",
+      "category": "Dexs",
+      "chains": [
+        "Sui",
+        "Solana"
+      ],
+      "tvl_usd": 283454254,
+      "change_7d": 18.204,
+      "mcap_usd": null,
+      "listed_at": "2020-03-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "wavenorth-206",
+      "name": "WaveNorth 206",
+      "category": "Yield",
+      "chains": [
+        "Polygon",
+        "Solana"
+      ],
+      "tvl_usd": 50071065862,
+      "change_7d": 17.0595,
+      "mcap_usd": null,
+      "listed_at": "2022-04-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "waveprime-210",
+      "name": "WavePrime 210",
+      "category": "Payments",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 56917994992,
+      "change_7d": 9.3668,
+      "mcap_usd": 85322574346,
+      "listed_at": "2023-03-17",
+      "gecko_id": "waveprime-210",
+      "symbol": "WAVE"
+    },
+    {
+      "slug": "waveridge-16",
+      "name": "WaveRidge 16",
+      "category": "Payments",
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Avalanche"
+      ],
+      "tvl_usd": 9350781,
+      "change_7d": 12.1091,
+      "mcap_usd": 2376963,
+      "listed_at": "2023-09-12",
+      "gecko_id": "waveridge-16",
+      "symbol": "WAVE"
+    },
+    {
+      "slug": "wavetide-38",
+      "name": "WaveTide 38",
+      "category": "RWA",
+      "chains": [
+        "Arbitrum",
+        "Sui",
+        "Polygon"
+      ],
+      "tvl_usd": 32004587,
+      "change_7d": 5.2886,
+      "mcap_usd": null,
+      "listed_at": "2020-05-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "waveumbra-184",
+      "name": "WaveUmbra 184",
+      "category": "Dexs",
+      "chains": [
+        "Polygon",
+        "Ethereum"
+      ],
+      "tvl_usd": 15999200982,
+      "change_7d": -13.9105,
+      "mcap_usd": null,
+      "listed_at": "2024-01-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "waveumbra-258",
+      "name": "WaveUmbra 258",
+      "category": "Payments",
+      "chains": [
+        "Avalanche",
+        "Ethereum"
+      ],
+      "tvl_usd": 363328223396,
+      "change_7d": 20.3994,
+      "mcap_usd": 229457773611,
+      "listed_at": "2024-05-14",
+      "gecko_id": "waveumbra-258",
+      "symbol": "WAVE"
+    },
+    {
+      "slug": "wavevault-149",
+      "name": "WaveVault 149",
+      "category": "RWA",
+      "chains": [
+        "Solana",
+        "Base"
+      ],
+      "tvl_usd": 3103442673,
+      "change_7d": -12.4389,
+      "mcap_usd": null,
+      "listed_at": "2025-02-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "wavezen-275",
+      "name": "WaveZen 275",
+      "category": "Payments",
+      "chains": [
+        "Avalanche",
+        "Polygon"
+      ],
+      "tvl_usd": 836271971779,
+      "change_7d": -14.289,
+      "mcap_usd": 536795207137,
+      "listed_at": "2024-04-14",
+      "gecko_id": "wavezen-275",
+      "symbol": "WAVE"
+    },
+    {
+      "slug": "yieldaero-148",
+      "name": "YieldAero 148",
+      "category": "Derivatives",
+      "chains": [
+        "Avalanche",
+        "Solana",
+        "Polygon"
+      ],
+      "tvl_usd": 3443272673,
+      "change_7d": -1.7022,
+      "mcap_usd": 799606582,
+      "listed_at": "2024-05-13",
+      "gecko_id": "yieldaero-148",
+      "symbol": "YIEL"
+    },
+    {
+      "slug": "yieldaero-241",
+      "name": "YieldAero 241",
+      "category": "Derivatives",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 186693536908,
+      "change_7d": 16.2792,
+      "mcap_usd": 203270305138,
+      "listed_at": "2024-09-10",
+      "gecko_id": "yieldaero-241",
+      "symbol": "YIEL"
+    },
+    {
+      "slug": "yielddelta-91",
+      "name": "YieldDelta 91",
+      "category": "Bridge",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 227429952,
+      "change_7d": 22.0722,
+      "mcap_usd": 341288080,
+      "listed_at": "2022-04-13",
+      "gecko_id": "yielddelta-91",
+      "symbol": "YIEL"
+    },
+    {
+      "slug": "yieldflux-28",
+      "name": "YieldFlux 28",
+      "category": "CDP",
+      "chains": [
+        "Ethereum",
+        "Polygon",
+        "Arbitrum"
+      ],
+      "tvl_usd": 14449207,
+      "change_7d": 17.4145,
+      "mcap_usd": 10395180,
+      "listed_at": "2022-06-11",
+      "gecko_id": "yieldflux-28",
+      "symbol": "YIEL"
+    },
+    {
+      "slug": "yieldharbor-285",
+      "name": "YieldHarbor 285",
+      "category": "Dexs",
+      "chains": [
+        "Sui"
+      ],
+      "tvl_usd": 1074971079394,
+      "change_7d": 20.9297,
+      "mcap_usd": 997671680364,
+      "listed_at": "2021-01-14",
+      "gecko_id": "yieldharbor-285",
+      "symbol": "YIEL"
+    },
+    {
+      "slug": "yieldion-170",
+      "name": "YieldIon 170",
+      "category": "Yield",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 6806109225,
+      "change_7d": 19.1202,
+      "mcap_usd": null,
+      "listed_at": "2022-01-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "yieldion-39",
+      "name": "YieldIon 39",
+      "category": "Dexs",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 31484591,
+      "change_7d": -4.4857,
+      "mcap_usd": 13782738,
+      "listed_at": "2022-04-13",
+      "gecko_id": "yieldion-39",
+      "symbol": "YIEL"
+    },
+    {
+      "slug": "yieldmint-48",
+      "name": "YieldMint 48",
+      "category": "Liquid Staking",
+      "chains": [
+        "Solana",
+        "Ethereum"
+      ],
+      "tvl_usd": 42824029,
+      "change_7d": 20.7255,
+      "mcap_usd": 33941214,
+      "listed_at": "2024-03-17",
+      "gecko_id": "yieldmint-48",
+      "symbol": "YIEL"
+    },
+    {
+      "slug": "yieldmint-55",
+      "name": "YieldMint 55",
+      "category": "Lending",
+      "chains": [
+        "Ethereum",
+        "Avalanche"
+      ],
+      "tvl_usd": 49927900,
+      "change_7d": -4.7545,
+      "mcap_usd": null,
+      "listed_at": "2025-06-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "yieldprime-68",
+      "name": "YieldPrime 68",
+      "category": "Dexs",
+      "chains": [
+        "Base",
+        "Solana"
+      ],
+      "tvl_usd": 113848218,
+      "change_7d": -9.9567,
+      "mcap_usd": 122454131,
+      "listed_at": "2020-05-15",
+      "gecko_id": "yieldprime-68",
+      "symbol": "YIEL"
+    },
+    {
+      "slug": "yieldtide-178",
+      "name": "YieldTide 178",
+      "category": "Yield",
+      "chains": [
+        "Solana",
+        "Polygon",
+        "Avalanche"
+      ],
+      "tvl_usd": 9898864327,
+      "change_7d": -14.9631,
+      "mcap_usd": null,
+      "listed_at": "2024-07-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "yieldtide-6",
+      "name": "YieldTide 6",
+      "category": "Options",
+      "chains": [
+        "Arbitrum",
+        "Polygon"
+      ],
+      "tvl_usd": 6685185,
+      "change_7d": -4.1328,
+      "mcap_usd": 3834291,
+      "listed_at": "2025-08-10",
+      "gecko_id": "yieldtide-6",
+      "symbol": "YIEL"
+    },
+    {
+      "slug": "yieldumbra-293",
+      "name": "YieldUmbra 293",
+      "category": "Yield",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 2570988158185,
+      "change_7d": -13.4096,
+      "mcap_usd": null,
+      "listed_at": "2020-09-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "yieldumbra-85",
+      "name": "YieldUmbra 85",
+      "category": "Options",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 222045108,
+      "change_7d": 10.0692,
+      "mcap_usd": 350121161,
+      "listed_at": "2024-08-17",
+      "gecko_id": "yieldumbra-85",
+      "symbol": "YIEL"
+    },
+    {
+      "slug": "yieldzen-215",
+      "name": "YieldZen 215",
+      "category": "Dexs",
+      "chains": [
+        "Arbitrum",
+        "Polygon"
+      ],
+      "tvl_usd": 76840900452,
+      "change_7d": -6.7836,
+      "mcap_usd": 20420197476,
+      "listed_at": "2022-02-10",
+      "gecko_id": "yieldzen-215",
+      "symbol": "YIEL"
+    },
+    {
+      "slug": "zenblue-144",
+      "name": "ZenBlue 144",
+      "category": "CDP",
+      "chains": [
+        "Sui",
+        "Ethereum"
+      ],
+      "tvl_usd": 3390851543,
+      "change_7d": -11.5046,
+      "mcap_usd": null,
+      "listed_at": "2021-01-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "zenblue-231",
+      "name": "ZenBlue 231",
+      "category": "Payments",
+      "chains": [
+        "Solana",
+        "Arbitrum"
+      ],
+      "tvl_usd": 135384188585,
+      "change_7d": -6.6731,
+      "mcap_usd": 134665313861,
+      "listed_at": "2025-09-18",
+      "gecko_id": "zenblue-231",
+      "symbol": "ZENB"
+    },
+    {
+      "slug": "zenecho-9",
+      "name": "ZenEcho 9",
+      "category": "Bridge",
+      "chains": [
+        "Ethereum",
+        "Avalanche",
+        "Solana"
+      ],
+      "tvl_usd": 8383359,
+      "change_7d": 12.6541,
+      "mcap_usd": null,
+      "listed_at": "2025-01-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "zenflux-29",
+      "name": "ZenFlux 29",
+      "category": "Bridge",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 19832792,
+      "change_7d": -10.7817,
+      "mcap_usd": null,
+      "listed_at": "2020-03-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "zengranite-44",
+      "name": "ZenGranite 44",
+      "category": "Bridge",
+      "chains": [
+        "BSC"
+      ],
+      "tvl_usd": 44957964,
+      "change_7d": 19.089,
+      "mcap_usd": null,
+      "listed_at": "2024-01-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "zenharbor-79",
+      "name": "ZenHarbor 79",
+      "category": "Lending",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 160261823,
+      "change_7d": -10.8212,
+      "mcap_usd": 108845723,
+      "listed_at": "2023-01-18",
+      "gecko_id": "zenharbor-79",
+      "symbol": "ZENH"
+    },
+    {
+      "slug": "zenonyx-262",
+      "name": "ZenOnyx 262",
+      "category": "CDP",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 605145565867,
+      "change_7d": -14.4101,
+      "mcap_usd": null,
+      "listed_at": "2023-02-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "zensolar-214",
+      "name": "ZenSolar 214",
+      "category": "Dexs",
+      "chains": [
+        "Solana",
+        "Sui",
+        "Base"
+      ],
+      "tvl_usd": 43270326488,
+      "change_7d": 12.2952,
+      "mcap_usd": 19996924270,
+      "listed_at": "2021-09-11",
+      "gecko_id": "zensolar-214",
+      "symbol": "ZENS"
+    },
+    {
+      "slug": "zentide-308",
+      "name": "ZenTide 308",
+      "category": "Payments",
+      "chains": [
+        "Solana",
+        "Polygon"
+      ],
+      "tvl_usd": 4340340932029,
+      "change_7d": 17.4388,
+      "mcap_usd": 3188864142092,
+      "listed_at": "2024-02-15",
+      "gecko_id": "zentide-308",
+      "symbol": "ZENT"
+    }
+  ],
+  "watchlist": [
+    "aerolumen-128",
+    "blueblue-146",
+    "blueflux-78",
+    "bluejade-118",
+    "bluejade-74",
+    "bluekite-305",
+    "bluelumen-92",
+    "coreaero-155",
+    "coregranite-145",
+    "corejade-303",
+    "coremint-281",
+    "deltaaero-87",
+    "echodelta-179",
+    "echoecho-108",
+    "echonorth-297",
+    "fluxaero-266",
+    "fluxion-130",
+    "fluxtide-239",
+    "graniteflux-197",
+    "granitenorth-217",
+    "graniteprime-164",
+    "graniteridge-259",
+    "granitesolar-283",
+    "granitewave-218",
+    "graniteyield-104",
+    "harborjade-295",
+    "harborprime-294",
+    "harborprime-299",
+    "harborquartz-96",
+    "harborvault-280",
+    "harborwave-205",
+    "ionkite-304",
+    "iononyx-238",
+    "ionprime-207",
+    "ionridge-134",
+    "ionyield-169",
+    "ionzen-138",
+    "jadegranite-80",
+    "jadejade-81",
+    "jadeprime-165",
+    "jadeprime-64",
+    "jadesolar-124",
+    "jadeumbra-240",
+    "kiteblue-204",
+    "kitedelta-181",
+    "kiteecho-195",
+    "kitetide-316",
+    "lumennorth-249",
+    "lumenzen-279",
+    "mintaero-103",
+    "mintflux-232",
+    "mintjade-137",
+    "mintwave-177",
+    "northgranite-110",
+    "northion-86",
+    "northjade-237",
+    "northlumen-290",
+    "northmint-191",
+    "northquartz-314",
+    "northvault-109",
+    "northyield-216",
+    "onyxecho-131",
+    "onyxjade-88",
+    "primeharbor-269",
+    "primejade-229",
+    "primeonyx-282",
+    "quartzmint-154",
+    "quartzmint-224",
+    "quartzridge-225",
+    "quartzumbra-284",
+    "ridgelumen-97",
+    "solarnorth-166",
+    "solarridge-277",
+    "solarsolar-122",
+    "tideaero-62",
+    "tidegranite-212",
+    "tidelumen-209",
+    "tidenorth-202",
+    "tidequartz-71",
+    "tidesolar-107",
+    "tideumbra-173",
+    "tideyield-112",
+    "tidezen-203",
+    "umbraecho-153",
+    "umbraonyx-95",
+    "vaultecho-106",
+    "vaultflux-174",
+    "wavedelta-270",
+    "wavekite-255",
+    "wavemint-192",
+    "wavemint-89",
+    "wavenorth-206",
+    "waveumbra-184",
+    "wavevault-149",
+    "yieldion-170",
+    "yieldtide-178",
+    "yieldumbra-293",
+    "zenblue-144",
+    "zenonyx-262"
+  ]
+}
