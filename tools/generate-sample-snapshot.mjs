@@ -2,6 +2,10 @@
 // schema (the ten snake_case fields, as_of / source / floor_usd / protocols / watchlist),
 // used to develop and test the radar offline. It is not real DefiLlama data.
 // Deterministic (seeded PRNG) so every run produces the same file.
+// The file is written compact, on a single line: it is a data fixture the
+// tests and the program only ever read through JSON.parse, never by eye,
+// and a one-line file keeps the shipped repository lean. The parsed data
+// is exactly what the pretty-printed form carried.
 // Usage: node tools/generate-sample-snapshot.mjs
 import fs from "node:fs";
 import path from "node:path";
@@ -62,5 +66,5 @@ const snapshot = {
 };
 
 const out = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "data", "sample-snapshot.json");
-fs.writeFileSync(out, JSON.stringify(snapshot, null, 2) + "\n");
+fs.writeFileSync(out, JSON.stringify(snapshot) + "\n");
 console.log(`wrote ${out}: ${protocols.length} protocols, watchlist ${watchlist.length}`);
