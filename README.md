@@ -83,6 +83,8 @@ deterministic: two runs write byte-identical `board.json`, `data.js` and
   are in that file's header.
 - `data/sample-snapshot.json` — synthetic fixture in the official schema,
   from `tools/generate-sample-snapshot.mjs` (seeded, deterministic).
+  It ships compact on a single line: everything reads it through
+  `JSON.parse`, and the generator writes exactly the file committed here.
 - `test/run-tests.mjs` — classification, fit-recovery, gate-shape,
   farm-step and end-to-end tests (including dossier byte-equality).
 
